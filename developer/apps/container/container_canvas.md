@@ -20,5 +20,7 @@ Existem situações em que a altura da sua página poderá mudar após o seu car
 
 Se pretende activar este comportamente após o carregamento inicial, deve então fazê-lo de forma manual através do seguinte código JavaScript:
 
-    // Get the Container singleton and bind resize event handler
-    Container.get().enable("onheightchange");
+```javascript
+// Get the Container singleton and bind resize event handler
+Container.get().enable("onheightchange");
+```

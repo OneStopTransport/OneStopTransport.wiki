@@ -29,9 +29,11 @@ O modo de execução *Inline* responde à necessidade de ultrapassar as limitaç
 
 Os *Web Layers* têm de ser executados através do modo *Inline*, enquanto as *Packaged Apps* podem ou não sê-lo. Para activar este modo em *Packaged Apps* deve incluir, no seu ficheiro de configuração o atributo `cajoled="true"`. Segue-se um exemplo:
 
-    <?xml version="1.0" encoding="utf-8"?>
-    <widget xmlns="http://www.w3.org/ns/widgets"
-       id="http://widgets.tice.ipn.pt/app-id" cajoled="true">
-       <name>Title</name>
-       <content src="index.html" />
-    </widget>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+   id="http://widgets.tice.ipn.pt/app-id" cajoled="true">
+   <name>Title</name>
+   <content src="index.html" />
+</widget>
+```

@@ -12,6 +12,8 @@ Em aplicações recentes é frequente utilizar-se o mecanismo de *pushState* ou 
 
 Sendo este caso de uso (a alteração dinâmica do URL através de *pushState* ou alteração da âncora) menos comum, se pretende activar este comportamento deve fazê-lo de forma manual através do seguinte código JavaScript:
 
-    // Get the Container singleton and bind the new event handlers
-    Container.get().enable("onpushstate");
-    Container.get().enable("onhashchange");   
+```javascript
+// Get the Container singleton and bind the new event handlers
+Container.get().enable("onpushstate");
+Container.get().enable("onhashchange");   
+```

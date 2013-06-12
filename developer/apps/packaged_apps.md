@@ -1,6 +1,6 @@
 # Packaged apps
 
-Este tipo de aplicações executam inteiramente no *browser* e a sua lógica de negócio está escrita em JavaScript. As *Packaged Apps* consistem num arquivo que segue a especificação de [*widgets* do W3C](developer/apps/w3c_widgets.md). 
+Este tipo de aplicações executam inteiramente no *browser* e a sua lógica de negócio está escrita em JavaScript. As *Packaged Apps* consistem num arquivo que segue a especificação de [*widgets* do W3C](wiki/w3c_widgets). 
 
 No caso específico do *One.Stop.Transport*, uma *Packaged App* pode ser do tipo *Web Layer*.
 
@@ -13,5 +13,5 @@ As *Web Layers* são aplicações *Packaged* criadas especialmente para o projec
 
 # Tutoriais
 
-- [Packaged App](developer/apps/tutorials/packaged.md)
-- [Web Layer](developer/apps/tutorials/web_layer.md)
+- [Packaged App](wiki/packaged_app_tutorial)
+- [Web Layer](wiki/web_layer_tutorial)

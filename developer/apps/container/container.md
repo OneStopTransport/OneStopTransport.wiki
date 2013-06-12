@@ -4,7 +4,7 @@ As aplicações do tipo Hosted são carregadas no contexto da *OST* através de 
 
 Este contentor inclui um pequeno *script* JavaScript (disponibilizado no passo final do processo de criação de aplicações deste tipo) que deve ser incluído na aplicação. Designado por *Application Container Client*, este permite uma contextualização mais transparente com a plataforma, nomeadamente no que diz respeito a:
 
-- [Dimensões dinâmicas das canvas de visualização](developer/apps/container/canvas.md)
-- [Modificações no endereço URL](developer/apps/container/url.md)
-- [Invocação das APIs JavaScript](developer/apps/container/api_js.md)
-- [Ambientes de execução de aplicações](developer/apps/container/envs.md)
+- [Dimensões dinâmicas das canvas de visualização](wiki/container_canvas)
+- [Modificações no endereço URL](wiki/container_url)
+- [Invocação das APIs JavaScript](wiki/container_api_js)
+- [Ambientes de execução de aplicações](wiki/container_env)
