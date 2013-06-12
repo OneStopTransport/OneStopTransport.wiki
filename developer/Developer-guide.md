@@ -1,6 +1,6 @@
 # Developer guide
 
-- [Tipos de aplicações](Tipos-de-aplica\xc3\xa7\xc3\xb5es)
+- [Tipos de aplicações](Tipos-de-aplicações)
 - [Recursos disponíveis](Resources)
 - [FAQ](Developer-faq)
 - [Changelog](Changelog)
