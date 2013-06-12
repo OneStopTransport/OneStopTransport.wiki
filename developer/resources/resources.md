@@ -12,21 +12,21 @@ De momento, a plataforma disponibiliza somente os seguintes *datasets*:
 
 As APIs disponibilizadas pela plataforma One.Stop.Transport são protegidas por um de dois mecanismos possíveis:
 
-- [Autenticação por chave](wiki/key_auth)
-- [OAuth](wiki/oauth)
+- [Autenticação por chave](key_auth)
+- [OAuth](oauth)
 
 ### Dados protegidos por chave
 
-- [Dados estáticos de transportes públicos](wiki/gtfs)
-- [Pontos de interesse](wiki/pois)
-- [Divisões administrativas de Portugal](wiki/regions)
-- [Planeador multimodal](wiki/planner)
-- [Cálculo de rotas](wiki/routing)
+- [Dados estáticos de transportes públicos](gtfs)
+- [Pontos de interesse](pois)
+- [Divisões administrativas de Portugal](regions)
+- [Planeador multimodal](planner)
+- [Cálculo de rotas](routing)
 
 ### Dados protegidos por OAuth
 
-- [Dados do utilizador](wiki/user)
-- [Acitivity Stream](wiki/activity_stream)
+- [Dados do utilizador](user)
+- [Acitivity Stream](activity_stream)
 
 ### Outros recursos
 

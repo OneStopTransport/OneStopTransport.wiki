@@ -2,8 +2,8 @@
 
 A plataforma *One.Stop.Transport* permite a publicação de aplicações em dois formatos: 
 
-- [Hosted](developer/apps/hosted.md)
-- [Packaged](developer/apps/packaged.md). 
+- [Hosted](hosted_apps)
+- [Packaged](packaged_apps). 
 
 A necessidade de suportar dois tipos de aplicações deve-se ao facto de, embora as aplicações *Packaged* sejam mais “responsivas”, rápidas, e interactivas, estas envolvem um modelo de programação distinto. Para além disso, o facto de serem escritas inteiramente em JavaScript pode ser limitativo em certos contextos. No entanto, para o utilizador final, esta distinção deve ser imperceptível.
 
