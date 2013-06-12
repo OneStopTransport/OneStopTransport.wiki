@@ -1,6 +1,6 @@
 # Developer guide
 
-- [Tipos de Aplicações](apps)
-- [Recursos disponíveis](resources)
-- [FAQ](faq)
-- [Changelog](changelog)
+- [Tipos de Aplicações](Tipo-de-aplicações)
+- [Recursos disponíveis](Resources)
+- [FAQ](Developer-faq)
+- [Changelog](Changelog)
