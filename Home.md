@@ -2,7 +2,7 @@ Bem-vindo à *wiki* da *OneStopTransport*! \o/
 
 # Quem somos?
 
-Somos parte da [equipa](https://github.com/OneStopTransport?tab=members) responsável pelo projecto [One.Stop.Transport](www.ost.pt), uma iniciativa _open data_ orientada para a mobilidade urbana.
+Somos parte da [equipa](https://github.com/OneStopTransport?tab=members) responsável pelo projecto [One.Stop.Transport](https://www.ost.pt), uma iniciativa _open data_ orientada para a mobilidade urbana.
 
 
 # Motivações
