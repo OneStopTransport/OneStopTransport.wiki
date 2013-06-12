@@ -16,4 +16,4 @@ O nosso trabalho passa por promover e dinamizar o movimento _open data_ na área
 
 Desenvolva aplicações sobre os dados que disponibilizamos e ajude-nos a aumentar a comunidade *Open Data* em Portugal! Este contributo é essencial para cativar o interesse das operadoras de transporte a partilhar os seus dados.
 
-[**Get started!**](wiki/index)
+[**Get started!**](wiki/Developer-guide)
