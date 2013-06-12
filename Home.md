@@ -1,6 +1,6 @@
 Bem-vindo à *wiki* da *OneStopTransport*! \o/
 
-![logo](images/ost_logo_small.png)
+![logo](wiki/images/ost_logo_small.png)
 
 # Quem somos?
 
