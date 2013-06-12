@@ -6,7 +6,7 @@
 
 ### Postos de Carregamento MOBI.E 
 
-* [_feature_] A plataforma One.Stop.Transport já disponibiliza dados sobre os Postos de Carregamento MOBI.E, para veículos eléctricos, na categoria 422 de Pontos de Interesse:
+* [ _feature_ ] A plataforma One.Stop.Transport já disponibiliza dados sobre os Postos de Carregamento MOBI.E, para veículos eléctricos, na categoria 422 de Pontos de Interesse:
 
 	```
 	https://api.ost.pt/pois?category=422
@@ -15,7 +15,7 @@
  
 ### Modelo POI com atributo *metadata*
 
-* [_enhancement_] Os Pontos de Interesse agora têm um atributo de metadados, já utilizado pelos Postos de Carregamento para informação como o número de tomadas. Este atributo poderá no futuro vir a ser utilizado para dados de acessibilidade, por exemplo.
+* [ _enhancement_ ] Os Pontos de Interesse agora têm um atributo de metadados, já utilizado pelos Postos de Carregamento para informação como o número de tomadas. Este atributo poderá no futuro vir a ser utilizado para dados de acessibilidade, por exemplo.
 
 Exemplo:
 
@@ -44,7 +44,7 @@ Objects: [
 
 ### APIs
 
-* [_feature_] Nova API que devolve, dado um conjunto de coordenadas, quais as divisões administrativas a que o ponto pertence: freguesia, munícipio e distrito.
+* [ _feature_ ] Nova API que devolve, dado um conjunto de coordenadas, quais as divisões administrativas a que o ponto pertence: freguesia, munícipio e distrito.
 
 Exemplo: `https://api.ost.pt/whereat?coords=-8.40,40.2`
 
@@ -65,7 +65,7 @@ Exemplo: `https://api.ost.pt/whereat?coords=-8.40,40.2`
 }
 ```
 
-* [_enhancement_] As APIs de distritos, munícipios e freguesias quando chamadas com os parâmetros `center` e `range`, devolvem as regiões ordenadas crescentemente por distância.
+* [ _enhancement_ ] As APIs de distritos, munícipios e freguesias quando chamadas com os parâmetros `center` e `range`, devolvem as regiões ordenadas crescentemente por distância.
 
 ---
 
@@ -75,16 +75,16 @@ Exemplo: `https://api.ost.pt/whereat?coords=-8.40,40.2`
 
 ### Social Sign-in
 
-* [_feature_] É agora possível registar e fazer sign-in no One.Stop.Transport a partir do *Facebook* e *Twitter*.
+* [ _feature_ ] É agora possível registar e fazer sign-in no One.Stop.Transport a partir do *Facebook* e *Twitter*.
  
 
 ### Hypermedia API
 
 As API's da One.Stop.Transport são agora [hypermedia](http://en.wikipedia.org/wiki/HATEOAS), de modo a facilitar o trabalho a *webcrawlers*.
 
-* [_enhancement_] Cada *resource* devolvido em lista contem agora na sua representação JSON o atributo *resource_uri*. Este indica *URI* correcto para aceder ao *resource* em causa.
+* [ _enhancement_ ] Cada *resource* devolvido em lista contem agora na sua representação JSON o atributo *resource_uri*. Este indica *URI* correcto para aceder ao *resource* em causa.
 
-* [_enhancement_] Os metadados que acompanham a resposta contêm agora o *URI* correspondente à página seguinte e anterior (*nex_page* e *previous_page* respectivamente) dos *resources* em causa.
+* [ _enhancement_ ] Os metadados que acompanham a resposta contêm agora o *URI* correspondente à página seguinte e anterior (*nex_page* e *previous_page* respectivamente) dos *resources* em causa.
 
 Exemplo:
 
@@ -109,16 +109,16 @@ Exemplo:
 
 ### Dev Challenge
 
-* [_enhancement_] O site do concurso *Dev Challenge* tem agora um novo e melhorado design.
+* [ _enhancement_ ] O site do concurso *Dev Challenge* tem agora um novo e melhorado design.
 
-* [_bugfix_] Corrigido *bug* na submissão de aplicações a concurso a partir de *browsers* *IE*.
+* [ _bugfix_ ] Corrigido *bug* na submissão de aplicações a concurso a partir de *browsers* *IE*.
 
 * O prazo de submissão de aplicações a concurso foi extendido de modo a abranger o segundo semestre do ano escolar 2012-2013. A data limite ainda está em discussão.
 
 
 ### OAuth
 
-* [_bugfix_] Foi corrigido um *bug* na implementação OAuth1.0 para suportar o fluxo para aplicações móveis nativas.
+* [ _bugfix_ ] Foi corrigido um *bug* na implementação OAuth1.0 para suportar o fluxo para aplicações móveis nativas.
 
 ---
 
@@ -180,10 +180,10 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
 
 **Data da release:** 5 de Novembro de 2012
 
-* [_enhancement_] Revisão das respostas de erro na submissão de _packaged apps_ e _hosted apps_
-* [_bugfix_] Corrigido um _bug_ no funcionamento do OAuth 2.0 _desktop flow_
-* [_bugfix_] _Web layers_ já funcionam com HTTPS
-* [_enhancement_] Melhorias ao nível do _sandboxing_ de _packaged apps_
+* [ _enhancement_ ] Revisão das respostas de erro na submissão de _packaged apps_ e _hosted apps_
+* [ _bugfix_ ] Corrigido um _bug_ no funcionamento do OAuth 2.0 _desktop flow_
+* [ _bugfix_ ] _Web layers_ já funcionam com HTTPS
+* [ _enhancement_ ] Melhorias ao nível do _sandboxing_ de _packaged apps_
 
 ---
 
@@ -191,7 +191,7 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
 
 **Data da release:** 2 de Novembro de 2012
 
-* [_feature_] Cálculo de rotas intermodal (disponível via [API](https://developer.ost.pt/api-explorer/#!/trips/plan_get) e através de uma [aplicação de demonstração](https://www.ost.pt/app/opentripplanner))
+* [ _feature_ ] Cálculo de rotas intermodal (disponível via [API](https://developer.ost.pt/api-explorer/#!/trips/plan_get) e através de uma [aplicação de demonstração](https://www.ost.pt/app/opentripplanner))
 
 ---
 
@@ -199,15 +199,15 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
 
 **Data da release:** 26 de Outubro de 2012
 
-* [_feature_] Suporte a aplicações móveis
-* [_feature_] Login via e-mail
-* [_feature_] Recuperação da password
-* [_feature_] HTTPS obrigatório em todo o site. As aplicações de demonstração (_packaged_) foram igualmente migradas.
-* [_enhancement_] Na API de ``trips`` foi removido o parâmetro ``with_stops``
-* [_enhancement_] Na API de ``trips`` os parâmetros ``date`` e ``time`` encontram-se agora separados
-* [_bugfix_] Corrigido um _bug_ na API ``next_routes``
-* [_enhancement_] Nas APIs de ``trips`` e ``stoptimes`` os campos ``arrival_time`` e ``departure_time`` passaram para a sua forma plural: ``arrival_times`` e ``departure_times``, respectivamente
-* [_bugfix_] Corrigido _bug_ no contentor de aplicações _Hosted_ e _Packaged_ que impedia a utilização de algumas APIs JavaScript (nomeadamente a de internacionalização)
+* [ _feature_ ] Suporte a aplicações móveis
+* [ _feature_ ] Login via e-mail
+* [ _feature_ ] Recuperação da password
+* [ _feature_ ] HTTPS obrigatório em todo o site. As aplicações de demonstração (_packaged_) foram igualmente migradas.
+* [ _enhancement_ ] Na API de ``trips`` foi removido o parâmetro ``with_stops``
+* [ _enhancement_ ] Na API de ``trips`` os parâmetros ``date`` e ``time`` encontram-se agora separados
+* [ _bugfix_ ] Corrigido um _bug_ na API ``next_routes``
+* [ _enhancement_ ] Nas APIs de ``trips`` e ``stoptimes`` os campos ``arrival_time`` e ``departure_time`` passaram para a sua forma plural: ``arrival_times`` e ``departure_times``, respectivamente
+* [ _bugfix_ ] Corrigido _bug_ no contentor de aplicações _Hosted_ e _Packaged_ que impedia a utilização de algumas APIs JavaScript (nomeadamente a de internacionalização)
 
 ---
 
@@ -215,9 +215,9 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
 
 **Data de release:** 10 de Outubro de 2012
 
-* [*Bugfix*] É agora possível obter a fronteira geográfica dos distritos e ilhas de Portugal usando a API de [*districts*](https://developer.ost.pt/api-explorer/#!/districts);
-* [*Enhancement*] O *JSON* devolvido nas APIs agora é *single-line* e sem *whitespaces*, o que permite que as respostas sejam mais leves;
-* [*Enhancement*] Na *API* de horários (*[stoptimes](https://developer.ost.pt/api-explorer/#!/stoptimes)*), os campos *arrival_time* e *departure_time* podem agora ser de três tipos: *null*, *hora* ou *lista de horas*. Segue um exemplo de uma lista de horas devolvida:
+* [ *Bugfix* ] É agora possível obter a fronteira geográfica dos distritos e ilhas de Portugal usando a API de [*districts*](https://developer.ost.pt/api-explorer/#!/districts);
+* [ *Enhancement* ] O *JSON* devolvido nas APIs agora é *single-line* e sem *whitespaces*, o que permite que as respostas sejam mais leves;
+* [ *Enhancement* ] Na *API* de horários (*[stoptimes](https://developer.ost.pt/api-explorer/#!/stoptimes)*), os campos *arrival_time* e *departure_time* podem agora ser de três tipos: *null*, *hora* ou *lista de horas*. Segue um exemplo de uma lista de horas devolvida:
 
 ```      
 	"departure_time": [
@@ -234,7 +234,7 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
       ],
 ```
 
-* [*Enhancement*] A *API* de *[stops](https://developer.ost.pt/api-explorer/#!/stops)* sofreu alterações ao nível da resposta, apresentando o campo *parent_station* de forma diferente. Antes devolveria:
+* [ *Enhancement* ] A *API* de *[stops](https://developer.ost.pt/api-explorer/#!/stops)* sofreu alterações ao nível da resposta, apresentando o campo *parent_station* de forma diferente. Antes devolveria:
 
 ```      
 	"parent_station": {
@@ -246,7 +246,7 @@ E agora devolve:
 ```      
 	"parent_station_id": 1234
 ```
-* [*Enhancement*] A *API* de *[trips](https://developer.ost.pt/api-explorer/#!/trips)* sofreu alterações ao nível da resposta no que toca aos campos *shape* e *route*. Antes devolveria:
+* [ *Enhancement* ] A *API* de *[trips](https://developer.ost.pt/api-explorer/#!/trips)* sofreu alterações ao nível da resposta no que toca aos campos *shape* e *route*. Antes devolveria:
 
 ```      
 	"shape": {
