@@ -13,6 +13,8 @@ Acreditamos no _open data_ como forma de propiciar a criação de um ecossistema
 
 O nosso trabalho passa por promover e dinamizar o movimento _open data_ na área da mobilidade, através da construção de uma plataforma onde qualquer developer possa aceder aos dados e desenvolver aplicações.
 
+Conheça melhor o projecto [TICE.Mobilidade](http://tice.mobilidade.ipn.pt), em que nos inserimos.
+
 
 # Developer guide
 
