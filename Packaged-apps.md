@@ -13,4 +13,6 @@ As *Web Layers* são aplicações *Packaged* criadas especialmente para o projec
 ## Tutoriais
 
 - [Packaged App](Tutorial-packaged-app)
+<!---
 - [Web Layer](Tutorial-web-layer)
+--->
