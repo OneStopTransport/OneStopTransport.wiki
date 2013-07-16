@@ -1,5 +1,3 @@
-# Planeador Multimodal
-
 A plataforma *One.Stop.Transport* disponibiliza ao developer o serviço de planeador multimodal de rotas de transportes públicos. Este permite obter o melhor plano de deslocação entre dois pontos, usando transportes públicos. Por exemplo:
 
 * Obter plano entre dois pontos dada uma data e hora:
