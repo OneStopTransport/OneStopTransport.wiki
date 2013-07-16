@@ -1,5 +1,3 @@
-# Divisões administrativas de Portugal
-
 A plataforma *One.Stop.Transport* disponibiliza através da sua *API* os limites geo-referenciados das áreas administrativas de Portugal (distritos, municípios e freguesias). O serviço inclui um conjunto de funcionalidades, entre os quais:
 
 * Obter as freguesias interceptadas por um dado raio:
