@@ -1,10 +1,8 @@
-# Changelog
-
-## Versão 1.6.0
+### Versão 1.6.0
 
 **Data da release:** 13 de Março de 2013
 
-### Postos de Carregamento MOBI.E 
+#### Postos de Carregamento MOBI.E 
 
 * [ _feature_ ] A plataforma One.Stop.Transport já disponibiliza dados sobre os Postos de Carregamento MOBI.E, para veículos eléctricos, na categoria 422 de Pontos de Interesse:
 
@@ -13,7 +11,7 @@
 	``` 
  
  
-### Modelo POI com atributo *metadata*
+#### Modelo POI com atributo *metadata*
 
 * [ _enhancement_ ] Os Pontos de Interesse agora têm um atributo de metadados, já utilizado pelos Postos de Carregamento para informação como o número de tomadas. Este atributo poderá no futuro vir a ser utilizado para dados de acessibilidade, por exemplo.
 
@@ -42,7 +40,7 @@ Objects: [
 ```
 
 
-### APIs
+#### APIs
 
 * [ _feature_ ] Nova API que devolve, dado um conjunto de coordenadas, quais as divisões administrativas a que o ponto pertence: freguesia, munícipio e distrito.
 
@@ -69,16 +67,16 @@ Exemplo: `https://api.ost.pt/whereat?coords=-8.40,40.2`
 
 ---
 
-## Versão 1.5.0
+### Versão 1.5.0
 
 **Data da release:** 21 de Fevereiro de 2013
 
-### Social Sign-in
+#### Social Sign-in
 
 * [ _feature_ ] É agora possível registar e fazer sign-in no One.Stop.Transport a partir do *Facebook* e *Twitter*.
  
 
-### Hypermedia API
+#### Hypermedia API
 
 As API's da One.Stop.Transport são agora [hypermedia](http://en.wikipedia.org/wiki/HATEOAS), de modo a facilitar o trabalho a *webcrawlers*.
 
@@ -107,7 +105,7 @@ Exemplo:
 	}
 
 
-### Dev Challenge
+#### Dev Challenge
 
 * [ _enhancement_ ] O site do concurso *Dev Challenge* tem agora um novo e melhorado design.
 
@@ -116,21 +114,21 @@ Exemplo:
 * O prazo de submissão de aplicações a concurso foi extendido de modo a abranger o segundo semestre do ano escolar 2012-2013. A data limite ainda está em discussão.
 
 
-### OAuth
+#### OAuth
 
 * [ _bugfix_ ] Foi corrigido um *bug* na implementação OAuth1.0 para suportar o fluxo para aplicações móveis nativas.
 
 ---
 
-## Versão 1.4.1
+### Versão 1.4.1
 
 **Data da release:** 22 de Janeiro de 2013
 
-### API NextRoutes
+#### API NextRoutes
 
 * A API que devolve as próximas `trips`, que passam por uma determinada paragem, agrupadas por `route`, mudou o endereço de `https://api.ost.pt/stops/{stop_id}/routes/next` para `https://api.ost.pt/routes/next`, sendo que o recurso `stop_id` é agora passado como parâmetro no endereço (`?stop_id=…`)
 
-### Explorador da API
+#### Explorador da API
 
 * Os recursos `NextRoutes` e `Headsigns` foram agregados no recurso **Routes**, estando agora as suas APIs nesse [recurso](https://developer.ost.pt/api-explorer/#!/routes)
 
@@ -140,11 +138,11 @@ Exemplo:
 
 ---
 
-## Versão 1.4.0
+### Versão 1.4.0
 
 **Data da release:** 18 de Dezembro de 2012
 
-### OAuth.1
+#### OAuth.1
 
 * **Authorize** passou de `https://ost.pt/appbase/auth/` para `https://auth.ost.pt/v1/authorize/`
 
@@ -152,19 +150,19 @@ Exemplo:
 
 * **Access token** passou de `http://auth.mobility.tice.ipn.pt/oauth/access_token/` para `https://auth.ost.pt/v1/access_token/`
 
-### OAuth.2
+#### OAuth.2
 
 * **Authorize** passou de `https://ost.pt/appbase/auth/` para `https://auth.ost.pt/v2/authorize/`
 
 * **Token** passou de `http://auth.mobility.tice.ipn.pt/oauth2/v16/token/` para `https://auth.ost.pt/v2/token/`
 
-### API de dados
+#### API de dados
 
 Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt` perdendo a path `/rest/` do seu *URI*. Por exemplo:
 
 `https://ost.pt/rest/agencies` passou para `https://api.ost.pt/agencies` 
 
-### Outros
+#### Outros
 
 * **Explorador da API** passou de `https://www.ost.pt/developers/api-explorer` para `https://developer.ost.pt/api-explorer`
 
@@ -176,7 +174,7 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
 
 ---
 
-## Versão 1.3.1
+### Versão 1.3.1
 
 **Data da release:** 5 de Novembro de 2012
 
@@ -187,7 +185,7 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
 
 ---
 
-## Versão 1.3.0
+### Versão 1.3.0
 
 **Data da release:** 2 de Novembro de 2012
 
@@ -195,7 +193,7 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
 
 ---
 
-## Versão 1.2.0
+### Versão 1.2.0
 
 **Data da release:** 26 de Outubro de 2012
 
@@ -211,7 +209,7 @@ Todas as *APIs* disponibilizadas encontram-se agora no sub-domínio `api.ost.pt`
 
 ---
 
-## Versão 1.1.1
+### Versão 1.1.1
 
 **Data de release:** 10 de Outubro de 2012
 
@@ -265,7 +263,7 @@ E agora devolve:
 
 ---
 
-## Versão 1.1.0
+### Versão 1.1.0
 
 **Data de release**: 4 de Outubro de 2012
 
