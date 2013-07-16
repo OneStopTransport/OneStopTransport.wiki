@@ -1,5 +1,3 @@
-# Ambientes de execução de aplicações
-
 As aplicações podem ser executadas no portal de dois modos distintos:
 
 - *Framed*
@@ -20,14 +18,19 @@ De mencionar que este *iframe* é servido de um domínio distinto que o da plata
 
 Este mecanismo permite a troca de JSON de forma segura entre ambas partes. Este canal autenticado de comunicação é utilizado pelo cliente do contentor, *Application Container Client*.
 
+<!---
 No entanto, a interacção entre aplicações e plataforma através deste mecanismo é mais limitativa. No que diz respeito à interacção com objectos comuns, como o `mapa`, a simples troca de JSON não é suficiente. Por esta razão, os *Web Layers* são executados através de um modo alternativo designado modo *Inline*.
-
+--->
 
 ### Modo de execução Inline
 
 O modo de execução *Inline* responde à necessidade de ultrapassar as limitações acima indicadas, fazendo uso de um *web service*, o qual faz parte do projecto Google Caja. Este permite isolar a execução do código de forma a que a aplicação possa apenas manipular certos objectos, não pondo em causa a segurança do portal, das aplicações ou do utilizador.
 
-Os *Web Layers* têm de ser executados através do modo *Inline*, enquanto as *Packaged Apps* podem ou não sê-lo. Para activar este modo em *Packaged Apps* deve incluir, no seu ficheiro de configuração o atributo `cajoled="true"`. Segue-se um exemplo:
+<!---
+Os *Web Layers* têm de ser executados através do modo *Inline*, enquanto as *Packaged Apps* podem ou não sê-lo.
+--->
+
+Para activar este modo em *Packaged Apps* deve incluir, no seu ficheiro de configuração o atributo `cajoled="true"`. Segue-se um exemplo:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
