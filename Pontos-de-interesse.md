@@ -1,5 +1,3 @@
-# Pontos de interesse
-
 A plataforma *One.Stop.Transport* disponibiliza através da sua *API* um conjunto considerável de pontos interesse que abrange todo o território português. Infelizmente, a qualidade dos dados não é elevada. No entanto a equipa OST está a desenvolver esforços no sentido de inverter esta situação.
 
 A *API* de pontos de interesse oferece um conjunto de serviços úteis para o developer, entre os quais:
