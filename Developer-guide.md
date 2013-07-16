@@ -1,4 +1,4 @@
 - [Tipos de aplicações](Tipos-de-aplicações)
-- [Recursos disponíveis](Resources)
+- [Recursos disponíveis](Recursos)
 - [FAQ](Developer-faq)
 - [Changelog](Changelog)
