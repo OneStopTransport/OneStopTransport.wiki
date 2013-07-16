@@ -7,7 +7,8 @@ A plataforma *One.Stop.Transport* disponibiliza ao developer o serviço de plane
 
 ### Descodificar Encoded Polylines
 
-As geometrias da rota calculada estão **codificadas**. Para as descodificar estas *Encoded Polylines* pode usar a [API fornecida pela Google](https://developers.google.com/maps/documentation/utilities/polylineutility). <!-- `klltFhqkr@RDUf@CFq@tA` -->
+As geometrias da rota calculada estão **codificadas**. Para as descodificar estas *Encoded Polylines* pode usar a [API fornecida pela Google](https://developers.google.com/maps/documentation/utilities/polylineutility).
+<!--- `klltFhqkr@RDUf@CFq@tA` --->
 
 Para mais informações:
 
