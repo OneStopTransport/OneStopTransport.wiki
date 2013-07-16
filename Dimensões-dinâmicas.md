@@ -1,5 +1,3 @@
-# Dimensões dinâmicas
-
 O contentor permite a construção de layouts fluídos e responsivos, que se adeqúem a ecrãs de menores dimensões, como os de smartphones e tablets
 
 
