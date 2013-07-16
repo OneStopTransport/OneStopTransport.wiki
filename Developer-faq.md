@@ -1,5 +1,3 @@
-# Developer FAQ
-
 ### Onde começo?
 
 O primeiro passo consiste em registar conta na plataforma em `www.ost.pt`. Como ainda não existe a possibilidade de escolher o tipo de conta (individual / empresa), recomendamos usar uma conta 'developer' normal e usar essas credenciais para os testes de integração.
