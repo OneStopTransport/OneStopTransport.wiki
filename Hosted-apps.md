@@ -1,5 +1,3 @@
-# Hosted apps
-
 As *Hosted Apps* são aplicações alojadas no exterior da plataforma, num servidor a cargo do developer. Pode utilizar os seus próprios servidores *web* ou utilizar serviços de *platform as a service* (por exemplo: Heroku, Nodejitsu, Google App Engine, etc.).
 
 Este tipo de aplicações não têm de cumprir qualquer requisito tecnológico para poder ser disponibilizado no *Marketplace* da plataforma. Pode ser escrita em qualquer tipo de linguagem de programação e fazer uso de qualquer tipo de *framework web*. No entanto, há dois pormenores que convém salientar relativamente ao desenvolvimento de *Hosted Apps*: 
