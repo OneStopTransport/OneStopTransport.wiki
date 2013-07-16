@@ -1,5 +1,3 @@
-# Tutorial Packaged App
-
 ## Criação da aplicação "Hello World"
 
 ### Passo 1
