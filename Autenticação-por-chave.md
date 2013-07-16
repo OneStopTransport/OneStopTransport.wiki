@@ -1,5 +1,3 @@
-# Autenticação por chave
-
 A maior parte dos serviços requerem uma simples chave de autenticação. 
 
 Uma vez registado no portal, é necessário activar a opção developer na [_developer settings_](https://www.ost.pt/user/developer-settings)
