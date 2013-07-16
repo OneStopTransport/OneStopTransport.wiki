@@ -1,4 +1,6 @@
-# Tutorial Web Layer
+TBA
+
+<!---
 
 ## Criação do código Hello World
 
@@ -125,3 +127,5 @@ Neste momento, a sua aplicação está criada mas não publicada para os outros 
 ![publication](images/tutorials/hosted/publication.png)
 
 O seu Web Layer ficou neste momento pendente para aprovação. Assim que este for aprovado será notificado para o email especificado na sua conta de developer. Pode ainda visioná-lo tal como os utilizadores poderão, assim que esta seja aprovada, em `https://www.ost.pt/app/hello-world`.
+
+--->
