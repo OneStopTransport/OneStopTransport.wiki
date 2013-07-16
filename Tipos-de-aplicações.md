@@ -1,5 +1,3 @@
-# Tipos de aplicações
-
 A plataforma *One.Stop.Transport* permite a publicação de aplicações em dois formatos: 
 
 - [Hosted](Hosted-apps)
