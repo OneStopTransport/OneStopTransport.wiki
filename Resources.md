@@ -1,5 +1,3 @@
-# Recursos
-
 Use o nosso [API explorer](https://developer.ost.pt/api-explorer) para testar e conhecer os nossos serviços de uma maneira fácil e intuitiva. É só preciso de criar uma chave do tipo browser para fazer uso total desta funcionalidade.
 
 De momento, a plataforma disponibiliza somente os seguintes *datasets*:
