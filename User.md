@@ -1,5 +1,3 @@
-# Dados do utilizador
-
 A plataforma *One.Stop.Transport* possibilita que aplicações possam obter dados sensíveis do utilizador que a esteja a usar, **se e só se o utilizador o permitir**.
 
 É então possível aceder à API de utilizadores a fim de obter nome, e-mail entre outros dados relacionados.
