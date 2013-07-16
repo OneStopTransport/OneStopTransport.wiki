@@ -1,5 +1,3 @@
-# W3C Widgets
-
 A especificação [*Widgets* 1.0](http://www.w3.org/TR/widgets/) incide nas generalidades e princípios-chave da definição de aplicações *web*, deixando de parte alguns dos aspectos mais técnicos relativos à sua construção. Como tal, serve como um ponto de partida para a criação de especificações mais complexas ou para a adição de novas características exclusivas da aplicação. 
 
 O W3C pretende com esta especificação standardizar a forma como as aplicações web do tipo *client-side* devem ser escritas, assinadas digitalmente, protegidas, compactadas e deployed de forma independente da plataforma. 
