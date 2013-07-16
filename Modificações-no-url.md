@@ -1,5 +1,3 @@
-# Modificações no endereço URL
-
 À medida que o utilizador percorre a sua aplicação, isto é, clica em links que o encaminham para novas páginas, o URL do portal é actualizado em conformidade. A figura abaixo pretende exemplificar esse mesmo mecanismo, denominado *pushState* e faz parte da especificação do HTML5. 
 
 ![url_change](images/url-change.png)
