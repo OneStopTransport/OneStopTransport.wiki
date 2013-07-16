@@ -1,6 +1,8 @@
-# Invocação das APIs JavaScript
+Ao incluir o cliente do contentor, tem acesso às API’s JavaScript em aplicações do tipo *Hosted*. Desta forma, apesar das aplicações *Hosted* serem externas à plataforma, podem interagir com o portal e outras aplicações, da mesma forma que o fariam se fossem executadas de forma embebida (*Packaged Apps*). Para fazer uma chamada a uma das API’s deve invocar da seguinte forma:
 
+<!---
 Ao incluir o cliente do contentor, tem acesso às API’s JavaScript em aplicações do tipo *Hosted*. Desta forma, apesar das aplicações *Hosted* serem externas à plataforma, podem interagir com o portal e outras aplicações, da mesma forma que o fariam se fossem executadas de forma embebida (*Packaged Apps* e *Web Layers*). Para fazer uma chamada a uma das API’s deve invocar da seguinte forma:
+--->
 
 ```javascript
 // Get the Container singleton and call an API method
@@ -26,10 +28,14 @@ Existe um *alias* mais sintético que poderá igualmente utilizar na sua aplica�
 $c().services(methodID, data, callback);
 ```
 
+Segue-se uma comparação entre a sintaxe utilizada nas *Hosted Apps* e nas *Packaged Apps* (com a *flag* `inline`):
+
+<!---
 Segue-se uma comparação entre a sintaxe utilizada nas *Hosted Apps* e nas *Web Layers* ou *Packaged Apps* (com a *flag* `inline`):
+--->
 
 ```javascript
-/* Web Layer */
+/* Packaged App */
 services.comm.register("public", "chat users", "all", function() {
    // ...
 });
