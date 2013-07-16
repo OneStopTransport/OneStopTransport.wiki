@@ -1,6 +1,6 @@
-## Criação da aplicação "Hello World"
+### Criação da aplicação "Hello World"
 
-### Passo 1
+#### Passo 1
 
 Crie uma directoria onde serão armazenados os seus ficheiros HTML, CSS, JavaScript e imagens. Adicione a seguinte informação ao seu primeiro ficheiro, de nome `index.html`:
 
@@ -18,11 +18,11 @@ Crie uma directoria onde serão armazenados os seus ficheiros HTML, CSS, JavaScr
 
 Este ficheiro deve consistir num documento HTML com as mesmas características que as páginas web usuais. Pode fazer referência a conteúdo externo e permite incluir e executar linguagens de _scripting_ interpretáveis, como JavaScript
 
-### Passo 2
+#### Passo 2
 
 Inclua uma imagem (de preferência do tipo JPEG, com a extensão `.jpg`) que represente o logótipo da sua aplicação. Neste exemplo foi-lhe dada o nome `icon.jpg`.
 
-### Passo 3
+#### Passo 3
 
 Crie um ficheiro de nome `config.xml` com a seguinte informação:
 
@@ -39,17 +39,17 @@ Este é um ficheiro de manifesto que possui as informações necessárias à ini
 
 O ID escolhido para a aplicação foi `hello-world`. É importante que o prefixo seja sempre `http://widgets.tice.ipn.pt`.
 
-### Passo 4
+#### Passo 4
 
 Crie um arquivo comprimido ZIP que contenha o conteúdo existente no interior da pasta (não inclua a pasta em si, mas apenas o seu conteúdo)
 
-### Passo 5
+#### Passo 5
 
 Altere a extensão de `.zip` para `.wgt`. A este ficheiro comprimido é dado o nome de **widget** na especificação [*Widgets* 1.0 do W3C](http://www.w3.org/TR/widgets/).
 
-## Adicionar ao portal
+### Adicionar ao portal
 
-### Passo 1
+#### Passo 1
 
 Entre no portal com a sua conta de developer. 
 
@@ -57,19 +57,19 @@ Aceda à zona “Aplicações Web” (na língua inglesa, “Web Apps”), ao se
 
 ![add app](images/tutorials/hosted/add_app.png)
 
-### Passo 2
+#### Passo 2
 
 Carregue em “Criar uma nova aplicação packaged” (na língua inglesa, “Create a Web Packaged App”).
 
 ![create app](images/tutorials/packaged/create_app.png)
 
-### Passo 3
+#### Passo 3
 
 Faça upload do arquivo comprimido WGT.
 
 ![upload app](images/tutorials/packaged/upload_app.png)
 
-### Passo 4
+#### Passo 4
 
 Neste momento, a sua aplicação está criada mas não publicada para os outros utilizadores da plataforma. Para o fazer tem de ir à página de administração da sua aplicação e na *tab* “Publicar no Marketplace” (na língua inglesa, “Publish to Marketplace”) clicar no butão de publicação.
 
