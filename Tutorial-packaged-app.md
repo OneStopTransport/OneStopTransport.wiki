@@ -71,7 +71,7 @@ Faça upload do arquivo comprimido WGT.
 
 #### Passo 4
 
-Neste momento, a sua aplicação está criada mas não publicada para os outros utilizadores da plataforma. Para o fazer tem de ir à página de administração da sua aplicação e na *tab* “Publicar no Marketplace” (na língua inglesa, “Publish to Marketplace”) clicar no butão de publicação.
+Neste momento, a sua aplicação está criada mas não publicada para os outros utilizadores da plataforma. Para o fazer tem de ir à página de administração da sua aplicação e na *tab* “Publicar no Marketplace” (na língua inglesa, “Publish to Marketplace”) clicar no botão de publicação.
 
 ![publication](images/tutorials/hosted/publication.png)
 
