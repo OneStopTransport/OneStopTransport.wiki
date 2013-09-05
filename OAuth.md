@@ -46,3 +46,10 @@ Embora tenha o mesmo propósito, o seu *flow* de autorização é mais complexo 
 Além da complexidade acrescida, este foi só concebido de raíz para clientes do tipo web, não oferecendo mecanismos seguros alternativos para outro tipo de aplicações.
 
 A manutenção deste protocolo na plataforma OST, deve-se unicamente ao facto de actualmente existir um maior suporte a nível aplicacional para aplicações web, por parte da comunidade Open Source. Uma vez alterada esta realidade é de prever a sua **descontinuação**.
+
+
+### Frameworks & Libraries
+
+> **rauth** - https://github.com/litl/rauth - A Python library for OAuth 1.0/a, 2.0
+
+> **django-oauth-toolkit** - https://github.com/evonove/django-oauth-toolkit - OAuth2 goodies for the Djangonauts
