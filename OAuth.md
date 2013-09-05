@@ -53,3 +53,5 @@ A manutenção deste protocolo na plataforma OST, deve-se unicamente ao facto de
 * **rauth** - https://github.com/litl/rauth - A Python library for OAuth 1.0/a, 2.0
 
 * **django-oauth-toolkit** - https://github.com/evonove/django-oauth-toolkit - OAuth2 goodies for the Djangonauts
+
+* **oauth.io** - https://oauth.io / https://github.com/oauth-io/oauthd - Integrate 80+ OAuth providers in minutes
