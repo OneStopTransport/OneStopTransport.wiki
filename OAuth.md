@@ -21,11 +21,14 @@ A sua especificação oferece diferentes *flows* para diferentes tipos clientes:
 
 - [Aplicações web server-side](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-4.1)
 - [Aplicações client-side(javascript)](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-4.2)
-- [Aplicações nativas (desktop e mobile)](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-4.2)
+- [Aplicações nativas (desktop e mobile)](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-9)
 
-Pelas características acima mencionadas, é **recomendado** o uso deste protocolo para obter autorização do utilizador para aceder aos seus dados.
+Pelas características acima mencionadas, é ** fortemente recomendado** o uso deste protocolo para obter autorização do utilizador para aceder aos seus dados.
 
 ### OAuth1
+
+> **Atenção:**
+> Deixará de ser suportado a partir de 1 de Janeiro de 2014.
 
 Embora tenha o mesmo propósito, o seu *flow* de autorização é mais complexo que o do seu sucessor:
 
@@ -44,8 +47,6 @@ Embora tenha o mesmo propósito, o seu *flow* de autorização é mais complexo 
 > https://auth.ost.pt/v1/access_token
 
 Além da complexidade acrescida, este foi só concebido de raíz para clientes do tipo web, não oferecendo mecanismos seguros alternativos para outro tipo de aplicações.
-
-A manutenção deste protocolo na plataforma OST, deve-se unicamente ao facto de actualmente existir um maior suporte a nível aplicacional para aplicações web, por parte da comunidade Open Source. Uma vez alterada esta realidade é de prever a sua **descontinuação**.
 
 
 ### Frameworks & Libraries
