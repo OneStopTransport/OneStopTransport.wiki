@@ -4,5 +4,5 @@ Este contentor inclui um pequeno *script* JavaScript (disponibilizado no passo f
 
 - [Dimensões dinâmicas das canvas de visualização](Dimensões-dinâmicas)
 - [Modificações no endereço URL](Modificações-no-URL)
-- [Invocação das APIs JavaScript](Invocação-das-API-JavaScript)
+- [Invocação das API JavaScript](Invocação-das-API-JavaScript)
 - [Ambientes de execução de aplicações](Ambientes-de-execução-de-aplicações)
