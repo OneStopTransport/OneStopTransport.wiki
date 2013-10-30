@@ -6,7 +6,7 @@
 
 * [_feature_] É possível agora pesquisar pelas aplicações existentes no catálogo de aplicações.
 
-![search](https://raw.github.com/wiki/OneStopTransport/OneStopTransport/images/search_apps.png)
+    ![search](https://raw.github.com/wiki/OneStopTransport/OneStopTransport/images/search_apps.png)
 
 #### Unpublish Apps
 
