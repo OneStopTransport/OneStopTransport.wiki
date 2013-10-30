@@ -1,3 +1,29 @@
+### Versão 1.7.0
+
+**Data da release:** 22 de Outubro de 2013
+
+#### Search Apps
+
+* [_feature_] É possível agora pesquisar pelas aplicações existentes no catálogo de aplicações.
+
+![search](wiki/images/search_apps.png)
+
+#### Unpublish Apps
+
+* [_feature_] Depois de publicada uma aplicação, só era possível removê-la do catálogo de aplicações, agora já é possível fazer *unpublish* dessa *app*.
+
+#### Design do Portal
+
+* [_feature_] As aplicações podem ser associadas a uma iniciativa, por exemplo um determinado concurso de aplicações,  o que permite catalogar com mais detalhe as *apps* presentes no portal e as que serão submetidas no futuro.
+
+* [_enhancement_] Foram actualizados os [*styleguides*](https://developer.ost.pt/docs/front-end-style-guides/) para a mais recente versão do *Bootstrap*.
+
+#### Campo `last_modified` do *resource* POI
+
+* [_enhancement_] O campo `last_modified` do *resource* POI reflecte agora eventuais actualizações à categoria à qual pertence ou às *tags* que lhe estejam associadas.
+
+---
+
 ### Versão 1.6.0
 
 **Data da release:** 13 de Março de 2013
