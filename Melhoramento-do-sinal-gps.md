@@ -4,11 +4,11 @@ Esta página pretende descrever duas componentes desenvolvidas para este project
 
 [Terminal para demonstração do serviço VRS.](#terminal-para)
 
-#Virtual Reference Station, VRS.{#virtual-reference-station}
+## Virtual Reference Station, VRS.{#virtual-reference-station}
 
 Estação diferencial de [GPS](http://www.gps.gov/systems/gps/) virtual, VRS (Virtual Reference Station),  com base no sistema [EGNOS](http://www.egnos-pro.esa.int/index.html) (European Geostationary Navigation Overlay Service) da [ESA](http://www.esa.int/ESA) (European Space Agency).
 
-## Introdução ##
+## Introdução
 Com este serviço pretende-se colmatar o problema da recepção de sinais SBAS (Satellite-Based Augmentation System) provenientes do sistema EGNOS, em situações de sombra, muito comuns em cidades. As obstruções  ao sinal EGNOS são derivadas por obstáculos, nomeadamente edifícios que se encontram entre o receptor de GPS e o satélite  EGNOS, uma vez que os satélites SBAS são geoestacionários e posicionam-se ao nível do equador.
 
 Este serviço foi desenvolvido tendo como base o sistema [SISNET](http://www.egnos-pro.esa.int/sisnet/uas.html) (Signal In Space through the internet) oferecido pela ESA. O sistema SISNET oferece os dados enviados pelos satélites SBAS mas através da internet, como esta informação é possível criar estações virtuais como é o caso deste projecto.
