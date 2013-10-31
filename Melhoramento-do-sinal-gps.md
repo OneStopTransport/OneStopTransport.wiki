@@ -4,7 +4,7 @@ Esta página pretende descrever duas componentes desenvolvidas para este project
 
 [Terminal para demonstração do serviço VRS.](#terminal-para)
 
-## Virtual Reference Station, VRS.{#virtual-reference-station}
+## Virtual Reference Station, VRS
 
 Estação diferencial de [GPS](http://www.gps.gov/systems/gps/) virtual, VRS (Virtual Reference Station),  com base no sistema [EGNOS](http://www.egnos-pro.esa.int/index.html) (European Geostationary Navigation Overlay Service) da [ESA](http://www.esa.int/ESA) (European Space Agency).
 
