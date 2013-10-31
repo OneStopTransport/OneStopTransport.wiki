@@ -1,8 +1,8 @@
 Esta página pretende descrever duas componentes desenvolvidas para este projecto, uma estação de referência e um terminal para demonstrações.
 
-[Virtual Reference Station, VRS.](#virtual-reference-station)
+[Virtual Reference Station, VRS.](#virtual-reference-station-vrs)
 
-[Terminal para demonstração do serviço VRS.](#terminal-para)
+[Terminal para demonstração do serviço VRS.](#terminal-para-demonstra%C3%A7%C3%A3o-do-servi%C3%A7o-vrs-terminal-para)
 
 ## Virtual Reference Station, VRS
 
@@ -143,7 +143,7 @@ Uma vez que o serviço fornece correcção de dados para o local indicado pelo G
  	$GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47\r\n
 ----------
 
-#Terminal para demonstração do serviço VRS. {#terminal-para}
+##Terminal para demonstração do serviço VRS
 
 
 O terminal é constituído por um GPS profissional (alimentado por uma bateria) e por um smartphone com sistema operativo Android. No android é instalada uma aplicação gráfica e um serviço de interface NTRIP para ligar o smartphone ao VRS. O GPS externo tem a capacidade de receber dados RTCM através de uma interface RS232, como o smartphone não tem uma interface física RS232, foi necessário arranjar um dispositivo que realizasse uma interface Bluetooth para RS232.
