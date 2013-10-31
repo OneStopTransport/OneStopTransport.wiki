@@ -33,3 +33,5 @@ As APIs disponibilizadas pela plataforma One.Stop.Transport são protegidas por 
    ![Exemplo de chamadas às JS API a partir de uma packaged app](https://raw.github.com/wiki/OneStopTransport/OneStopTransport/images/js-api-example.png)
 
 - [Style guides](https://developer.ost.pt/docs/front-end-style-guides/) - este guia de estilos permite definir directrizes e princípios que são essenciais para produzir um design visual uniforme com a OST.
+
+- Existe uma API com o objectivo de melhorar o sinal GPS segundo o algoritmo NTrip. Mais detalhes [**aqui**](Melhoramento do Sinal GPS).
