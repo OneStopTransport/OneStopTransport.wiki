@@ -2,3 +2,4 @@
 - [Recursos disponíveis](Recursos)
 - [FAQ](Developer-faq)
 - [Changelog](Changelog)
+- [Troubleshooting](Troubleshooting)
