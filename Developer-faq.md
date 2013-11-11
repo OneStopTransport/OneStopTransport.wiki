@@ -18,6 +18,6 @@ A plataforma *One.Stop.Transport* vive de dados, tendo as suas APIs sido criadas
 Basta inserir um tópico no fórum de suporte e esperar que seja respondido.
 
 
-### A minha Hosted App não aparece bem em alguns browsers. O que fazer?
+### A minha *hosted app* não aparece bem em alguns browsers. O que fazer?
 
-A www.ost.pt funciona sob o protocolo SSL, ou seja, todas as páginas são servidas via HTTPS. Se uma *hosted app*, disponível apenas por HTTP, for carregada num `iframe`, o conteúdo da mesma pode não ser imediatamente apresentado pelos *browsers*, visto ser considerado inseguro. Como tal, recomendamos que disponibilizem as *hosted apps* com SSL.
+A www.ost.pt funciona sob o protocolo SSL, ou seja, todas as páginas são servidas via HTTPS. Se uma *hosted app*, disponível apenas por HTTP, for carregada num `iframe`, o conteúdo da mesma pode não ser imediatamente apresentado pelos *browsers*, visto ser considerado inseguro. Como tal, para evitar que os utilizadores tenham de alterar as preferências de segurança dos seus *browsers*, recomendamos que disponibilizem as *hosted apps* com SSL.
