@@ -23,6 +23,6 @@ Basta inserir um tópico no fórum de suporte e esperar que seja respondido.
 A www.ost.pt funciona sob o protocolo SSL, ou seja, todas as páginas são servidas via HTTPS. Se uma *hosted app*, disponível apenas por HTTP, for carregada num `iframe`, o conteúdo da mesma pode não ser imediatamente apresentado pelos *browsers*, visto ser considerado inseguro. Como tal, para evitar que os utilizadores tenham de alterar as preferências de segurança dos seus *browsers*, recomendamos que disponibilizem as *hosted apps* com SSL.
 
 
-### Quais são *guidelines* para os ícones das aplicações?
+### Quais são as *guidelines* para os ícones das aplicações?
 
 Para uma apresentação optimizada no *marketplace* da OST, recomenda-se fortemente que as aplicações apresentem um ícone quadrado, com **dimensões iguais ou superiores a 270x270 pixels**, garantindo assim que são apresentadas com boa definição tanto em *desktop* como em *mobile*. Disponibilizamos um ficheiro `.psd` como *template* [**aqui**](https://raw.github.com/wiki/OneStopTransport/OneStopTransport/files/template-imagem.psd).
