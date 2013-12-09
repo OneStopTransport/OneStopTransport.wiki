@@ -16,9 +16,14 @@ As APIs disponibilizadas pela plataforma One.Stop.Transport são protegidas por 
 ### Dados protegidos por chave
 
 - [Dados estáticos de transportes públicos](Dados-estáticos-de-transportes-públicos)
+  - Serviços Municipalizados de Transportes Urbanos de Coimbra (SMTUC)
+  - MoveAveiro - Empresa Municipal de Mobilidade, E.M.
+  - CP Comboios de Portugal
 - [Pontos de interesse](Pontos-de-interesse)
+  - Dados do Município do Porto
 - [Divisões administrativas de Portugal](Divisões-administrativas)
 - [Planeador multimodal](Planeador-multimodal)
+  - Integração com serviço [bike emotion](http://www.bikeemotion.com)
 - [Cálculo de rotas](Cálculo-de-rotas)
 
 ### Dados protegidos por OAuth
