@@ -12,7 +12,7 @@ A representção destes dados é baseada no [General transit Feed Specification 
         <td>Representa uma agência de trânsito ou uma operadora</td>
     </tr>
     <tr>
-        <td>Routes</td>
+        <td>Route</td>
         <td>Entidade que representa uma rota completa. O termo correcto em Português é linha</td>
     </tr>
     <tr>
