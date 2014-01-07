@@ -28,7 +28,7 @@ Pelas características acima mencionadas, é ** fortemente recomendado** o uso d
 ### OAuth1
 
 > **Atenção:**
-> Deixará de ser suportado a partir de 1 de Janeiro de 2014.
+> Deixará de ser suportado a partir de Janeiro de 2014.
 
 Embora tenha o mesmo propósito, o seu *flow* de autorização é mais complexo que o do seu sucessor:
 
