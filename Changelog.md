@@ -1,3 +1,17 @@
+### Versão 1.8.0
+
+**Data da release:** 17 de Janeiro de 2014
+
+#### E-mail confirmation
+
+* [_enhancement_] Quando um utilizador se regista na plataforma, é-lhe enviado um e-mail com um link para activar a sua conta, só podendo autenticar-se em www.ost.pt depois de proceder a essa activação.
+
+* [_feature_] Foi descontinuado o protocolo de autorização `OAuth 1.0`, tal como havia sido [publicado](http://blog.ost.pt/post/72651694715/descontinuacao-do-oauth-1-0 "Descontinuação do OAuth 1.0"), e foram removidos alguns _legacy URL_ (descontinuados).
+
+* [_enhancement_] Foram melhoradas algumas traduções para português.
+
+---
+
 ### Versão 1.7.0
 
 **Data da release:** 22 de Outubro de 2013
@@ -14,7 +28,7 @@
 
 #### Design do Portal
 
-* [_feature_] As aplicações podem ser associadas a uma iniciativa, por exemplo um determinado concurso de aplicações,  o que permite catalogar com mais detalhe as *apps* presentes no portal e as que serão submetidas no futuro.
+* [_feature_] As aplicações podem ser associadas a uma iniciativa, por exemplo um determinado concurso de aplicações, o que permite catalogar com mais detalhe as *apps* presentes no portal e as que serão submetidas no futuro.
 
 * [_enhancement_] Foram actualizados os [*styleguides*](https://developer.ost.pt/docs/front-end-style-guides/) para a mais recente versão do *Bootstrap*.
 
