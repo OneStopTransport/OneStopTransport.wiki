@@ -6,7 +6,11 @@
 
 * [_enhancement_] Quando um utilizador se regista na plataforma, é-lhe enviado um e-mail com um link para activar a sua conta, só podendo autenticar-se em www.ost.pt depois de proceder a essa activação.
 
+#### OAuth 1.0 
+
 * [_feature_] Foi descontinuado o protocolo de autorização `OAuth 1.0`, tal como havia sido [publicado](http://blog.ost.pt/post/72651694715/descontinuacao-do-oauth-1-0 "Descontinuação do OAuth 1.0"), e foram removidos alguns _legacy URL_ (descontinuados).
+
+#### Internacionalização
 
 * [_enhancement_] Foram melhoradas algumas traduções para português.
 
