@@ -11,7 +11,7 @@ De momento, a plataforma disponibiliza somente os seguintes *datasets*:
 As APIs disponibilizadas pela plataforma One.Stop.Transport são protegidas por um de dois mecanismos possíveis:
 
 - [Autenticação por chave](Autenticação-por-chave)
-- [OAuth](OAuth)
+- [OAuth](OAuth2)
 
 ### Dados protegidos por chave
 
