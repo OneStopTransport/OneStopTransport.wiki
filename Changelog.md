@@ -1,3 +1,13 @@
+### Versão 1.8.1
+
+**Data da release:** 27 de Janeiro de 2014
+
+#### API: Category has parent?
+
+* [_feature_] A API de categorias de Pontos de Interesse agora possui um atributto (*boolean*) de nome `has_parent` que permite filtrar as categorias pelo facto de terem uma categoria-pai ou não.
+
+---
+
 ### Versão 1.8.0
 
 **Data da release:** 17 de Janeiro de 2014
