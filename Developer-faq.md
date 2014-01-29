@@ -26,3 +26,8 @@ A OST funciona sob o protocolo SSL, ou seja, todas as páginas são servidas via
 ### Quais são as *guidelines* para os ícones das aplicações?
 
 Para uma apresentação optimizada no *marketplace* da OST, recomenda-se fortemente que as aplicações apresentem um ícone quadrado, com **dimensões iguais ou superiores a 270x270 pixels**, garantindo assim que são apresentadas com boa definição tanto em *desktop* como em *mobile*. Disponibilizamos um ficheiro `.psd` como *template* [**aqui**](https://raw.github.com/wiki/OneStopTransport/OneStopTransport/files/template-imagem.psd).
+
+
+### O que são as iniciativas associadas às aplicações?
+
+É previsível que haja concursos de aplicações específicos de eventos e/ou regiões. Quando o *developer* submete uma aplicação no portal, independente de ser *Packaged*, *Hosted* ou *Mobile*, é-lhe pedida uma iniciativa para associar à aplicação. No caso da aplicação ter sido desenvolvida com esse fim (concurso de aplicações), esse atributo deve ser preenchido de acordo com as iniciativas actualmente em vigor.
