@@ -31,7 +31,7 @@ Este ficheiro deve consistir num documento HTML com as mesmas características q
 
 #### Passo 2
 
-Inclua uma imagem que represente o logótipo da sua aplicação. Esta pode ter o formato JPEG, PNG ou TIFF mas deve ser um quadrado com pelo menos 230 *pixels* por lado. Neste exemplo foi-lhe dada o nome `icon.jpg`.
+Inclua uma imagem que represente o logótipo da sua aplicação. Esta pode ter o formato JPEG, PNG ou TIFF mas, para melhores resultados, **deve ser um quadrado com pelo menos 230 *pixels* por lado**. Neste exemplo foi-lhe dada o nome `icon.jpg`.
 
 #### Passo 3
 

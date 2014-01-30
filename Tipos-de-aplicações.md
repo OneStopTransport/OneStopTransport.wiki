@@ -1,12 +1,16 @@
-A plataforma *One.Stop.Transport* permite a publicação de aplicações em dois formatos: 
+A plataforma *One.Stop.Transport* permite a publicação de aplicações *web* em dois formatos: 
 
 - [Hosted](Hosted-apps)
-- [Packaged](Packaged-apps). 
+- [Packaged](Packaged-apps)
 
 A necessidade de suportar dois tipos de aplicações deve-se ao facto de, embora as aplicações *Packaged* sejam mais “responsivas”, rápidas, e interactivas, estas envolvem um modelo de programação distinto. Para além disso, o facto de serem escritas inteiramente em `JavaScript` pode ser limitativo em certos contextos. No entanto, para o utilizador final, esta distinção deve ser imperceptível.
 
+A plataforma também suporta o registo de aplicações móveis (para os sistemas operativos *iOS*, *Android* e *Windows Phone*), desde que estas estejam disponíveis na respectiva *store* oficial. Pode consultar mais informação na seguinte página: 
 
-### Que tipo de aplicação devo criar?
+- [Mobile](Mobile-apps)
+
+
+### Que tipo de aplicação (*web*) devo criar?
 
 Se a sua aplicação está intrinsecamente ligada a um servidor aplicacional (isto acontece particularmente nalgumas *frameworks*, em que o servidor gera código que é executado do lado do cliente), aconselha-se a criação de uma aplicação *Hosted*.
 
