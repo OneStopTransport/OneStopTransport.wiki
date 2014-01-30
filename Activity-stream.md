@@ -6,3 +6,5 @@ Importante frisar que esta API **requer autenticação via OAuth** pelo que ser�
 
 - Criar um *consumer* OAuth na sua [_developer dashboard_](https://www.ost.pt/dashboard/api-access).
 - Usar o parâmetro *scope* com o valor `activitystreams` para que a aplicação tenha permissões para aceder e publicar este tipo de dados.
+
+De momento não é possível testar as API que requerem OAuth no [API Explorer](https://developer.ost.pt/api-explorer/) da OST.

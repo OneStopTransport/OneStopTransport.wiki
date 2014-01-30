@@ -59,4 +59,4 @@ Explore as capacidades da nossa API de dados:
 * [Stoptimes](https://developer.ost.pt/api-explorer/#!/stoptimes)
 * [Shapes](https://developer.ost.pt/api-explorer/#!/shapes)
 
-Não se esqueça de criar uma chave do tipo browser na sua [_developer dashboard_](https://www.ost.pt/dashboard/api-access), para fazer uso total da [API explorer](https://developer.ost.pt/api-explorer).
+Não se esqueça de criar uma chave do tipo *browser* na sua [_developer dashboard_](https://www.ost.pt/dashboard/api-access), para fazer uso total da [API explorer](https://developer.ost.pt/api-explorer).

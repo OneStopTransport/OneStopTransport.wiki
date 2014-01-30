@@ -8,4 +8,4 @@ Explore as capacidades da nossa API:
 
 * [Cálculo de rotas](https://developer.ost.pt/api-explorer/#!/routing)
 
-Não se esqueça de criar uma chave do tipo browser na sua [_developer dashboard_](https://www.ost.pt/dashboard/api-access), para fazer uso total da [API explorer](https://developer.ost.pt/api-explorer).
+Não se esqueça de criar uma chave do tipo *browser* na sua [_Developer dashboard_](https://www.ost.pt/dashboard/api-access), para fazer uso total da [API explorer](https://developer.ost.pt/api-explorer).

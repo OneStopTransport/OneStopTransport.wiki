@@ -1,4 +1,4 @@
-A plataforma *One.Stop.Transport* disponibiliza ao developer o serviço de planeador multimodal de rotas de transportes públicos. Este permite obter o melhor plano de deslocação entre dois pontos, usando transportes públicos. Por exemplo:
+A plataforma *One.Stop.Transport* disponibiliza ao *developer* o serviço de planeador multimodal de rotas de transportes públicos. Este permite obter o melhor plano de deslocação entre dois pontos, usando transportes públicos. Por exemplo:
 
 * Obter plano entre dois pontos dada uma data e hora:
 
@@ -8,7 +8,8 @@ A plataforma *One.Stop.Transport* disponibiliza ao developer o serviço de plane
 ### Descodificar Encoded Polylines
 
 As geometrias da rota calculada estão **codificadas**. Para as descodificar estas *Encoded Polylines* pode usar a [API fornecida pela Google](https://developers.google.com/maps/documentation/utilities/polylineutility).
-<!--- `klltFhqkr@RDUf@CFq@tA` --->
+
+<!-- `klltFhqkr@RDUf@CFq@tA` -->
 
 Para mais informações:
 
@@ -22,4 +23,4 @@ Explore as capacidades da nossa API:
 
 * [Planeador multimodal](https://developer.ost.pt/api-explorer/#!/trips/plan_get)
 
-Não se esqueça de criar uma chave do tipo browser na sua [_developer dashboard_](https://www.ost.pt/dashboard/api-access), para fazer uso total da [API explorer](https://developer.ost.pt/api-explorer).
+Não se esqueça de criar uma chave do tipo browser na sua [_Developer dashboard_](https://www.ost.pt/dashboard/api-access), para fazer uso total da [API explorer](https://developer.ost.pt/api-explorer).
