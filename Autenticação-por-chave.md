@@ -1,18 +1,16 @@
-A maior parte dos serviços requerem uma simples chave de autenticação. 
-
-Uma vez registado no portal, é necessário activar a opção developer na [_developer settings_](https://www.ost.pt/user/developer-settings)
+A maior parte dos serviços requerem uma simples chave de autenticação. Uma vez registado no portal, é necessário activar a opção developer na página das [_Developer settings_](https://www.ost.pt/user/developer-settings)
 
 ![Developer settings](images/developer_settings.png)
 
-As chaves podem ser geradas automaticamente na [_developer dashboard_](https://www.ost.pt/dashboard/api-access)
+Quanto às chaves, estas podem ser geradas automaticamente na [_Developer dashboard_](https://www.ost.pt/dashboard/api-access)
 
 ![Developer dashbboard](images/developer_dashboard.png)
 
 
 ## Tipos de chave:
 
-- **Chave do tipo browser:** Esta chave só pode ser usada por aplicações _client-side_ (`JavaScript`).
-- **Chave do tipo server:** Esta chave só pode ser usada por aplicações _server-side_.
+- **Chave do tipo browser:** Esta chave só pode ser usada por aplicações _client-side_ (e.g. `JavaScript`).
+- **Chave do tipo server:** Esta chave só pode ser usada por aplicações _server-side_ (e.g. aplicações para Android ou iOS).
 
 ![Create keys](images/create_new_keys.png)
 
