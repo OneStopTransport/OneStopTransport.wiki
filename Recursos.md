@@ -2,13 +2,25 @@ Use o nosso [API explorer](https://developer.ost.pt/api-explorer) para testar e 
 
 De momento, a plataforma disponibiliza somente os seguintes *datasets*:
 
-- Dados estáticos dos SMTUC (Serviços Municipalizados de Transportes Urbanos de Coimbra)
+- Dados estáticos de transporte dos SMTUC (Serviços Municipalizados de Transportes Urbanos de Coimbra), da CP (Comboios de Portugal) e da MoveAveiro;
+
+    ![Dados estáticos de transporte no API Explorer](images/api_explorer_gtfs.png)
+
+- Pontos de Interesse dos vários distritos de Portugal;
+- Eventos do Munícipio do Porto;
+
+    ![Eventos e POI no API Explorer](images/api_explorer_pois.png)
+
+- Dados geográficos das divisões administrativas de Portugal;
+
+    ![Dados geográficos no API Explorer](images/api_explorer_caop.png)
+
 
 É esperado no entanto que essa lista venha a aumentar brevemente com dados (estáticos e/ou tempo-real) de outras agências de transporte nacionais.
 
 ### Segurança e autenticação
 
-As APIs disponibilizadas pela plataforma One.Stop.Transport são protegidas por um de dois mecanismos possíveis:
+As API disponibilizadas pela plataforma One.Stop.Transport são protegidas por um de dois mecanismos possíveis:
 
 - [Autenticação por chave](Autenticação-por-chave)
 - [OAuth](OAuth2)
@@ -18,7 +30,7 @@ As APIs disponibilizadas pela plataforma One.Stop.Transport são protegidas por 
 - [Dados estáticos de transportes públicos](Dados-estáticos-de-transportes-públicos)
   - Serviços Municipalizados de Transportes Urbanos de Coimbra (SMTUC)
   - MoveAveiro - Empresa Municipal de Mobilidade, E.M.
-  - CP Comboios de Portugal
+  - CP - Comboios de Portugal
 - [Pontos de interesse](Pontos-de-interesse)
   - Dados do Município do Porto
 - [Divisões administrativas de Portugal](Divisões-administrativas)
