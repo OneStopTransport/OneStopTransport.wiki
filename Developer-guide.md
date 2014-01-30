@@ -16,6 +16,7 @@ A tabela de conteúdos, apresentada em baixo, tem como objectivo uma pesquisa ma
 		- [W3C widgets](W3C-widgets)
 		- [Tutorial de Packaged Apps](Tutorial-packaged-app)
     - [Mobile Apps](Mobile-apps)
+		- [Tutorial de Mobile Apps](Tutorial-mobile-app)
 - [**Recursos disponíveis**](Recursos)
 	- *Segurança e autenticação*
 		- [Autenticação por chave](Autenticação-por-chave)
