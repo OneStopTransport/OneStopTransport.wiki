@@ -33,7 +33,7 @@ As APIs disponibilizadas pela plataforma One.Stop.Transport são protegidas por 
 
 ### Outros recursos
 
-- [API javascript](https://developer.ost.pt/js-api/template.html#comm-api/en) - De forma a garantir a interacção inter-aplicação e com o próprio portal, foram desenvolvidas API `Javascript` que os *developers* podem utilizar nas suas aplicações. Cada tipo de aplicação (*hosted* ou *packaged*) tem as suas especificidades técnicas e, por isso, a cada uma estão associados contentores, *scripts* implementados de forma a garantir o acesso correcto às API. Isto é transparente para os *developers*, excepto nas *hosted apps* em que é necessário importar o contentor (ficheiro `Javascript`) manualmente. Exemplo de utilização destas API a partir do *web inspector* do browser (de notar que tem que se escolher a *frame* correcta para o fazer):
+- [API JavaScript](https://developer.ost.pt/js-api/template.html#comm-api/en) - De forma a garantir a interacção inter-aplicação e com o próprio portal, foram desenvolvidas API `JavaScript` que os *developers* podem utilizar nas suas aplicações. Cada tipo de aplicação (*hosted* ou *packaged*) tem as suas especificidades técnicas e, por isso, a cada uma estão associados contentores, *scripts* implementados de forma a garantir o acesso correcto às API. Isto é transparente para os *developers*, excepto nas *hosted apps* em que é necessário importar o contentor (ficheiro `JavaScript`) manualmente. Exemplo de utilização destas API a partir do *web inspector* do browser (de notar que tem que se escolher a *frame* correcta para o fazer):
 
    ![Exemplo de chamadas às JS API a partir de uma packaged app](https://raw.github.com/wiki/OneStopTransport/OneStopTransport/images/js-api-example.png)
 

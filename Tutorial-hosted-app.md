@@ -19,10 +19,10 @@ De seguida procedemos à publicação no *Marketplace*. Se não pretende hospeda
 
 #### Requisitos para o tutorial
 
-- Ter uma conta na OST e estar registado como *developer* [1].
-- Editor de texto
+- Ter uma conta na OST e estar registado como *developer* [1];
+- Editor de texto.
 
-### Adicionar aplicação
+### Submeter aplicação no portal
 
 #### Passo 1
 
@@ -44,6 +44,8 @@ Ao efectuar o registo da sua aplicação na plataforma, é-lhe pedido que introd
 
 ![Create an Hosted App form](images/tutorials/hosted/form.png)
 
+Caso não saiba o que significa o campo *Iniciativa* no formulário, pode consultar as nossas [FAQ](Developer-faq#wiki-o-que-s%C3%A3o-as-iniciativas-associadas-%C3%A0s-aplica%C3%A7%C3%B5es).
+
 #### Passo 4
 
 A sua aplicação já está criada! Falta no entanto incluir a ligação para o ficheiro `JavaScript` mencionado. Este visa permitir uma integração mais transparente com a plataforma e possibilitar o acesso às *API JavaScript* (para comunicação, persistência, gestão de preferências, entre outros).
@@ -64,9 +66,14 @@ Neste momento, a sua aplicação está criada mas não publicada para os outros 
 
 Após isso é só aceder à *tab* “Publicar no Marketplace” (na língua inglesa, “Publish to Marketplace”) e carregar no butão de publicação.
 
-![Publicação da Aplicação](images/tutorials/hosted/publish.png)
+![Publicação da Aplicação](images/tutorials/hosted/publication.png)
 
 A sua aplicação ficou neste momento pendente para aprovação. Assim que esta for aprovada será notificado para o email especificado na sua conta de developer. Pode ainda visioná-lo tal como os utilizadores poderão, assim que esta seja aprovada, em `https://www.ost.pt/app/yourapp`.
+
+
+### Dúvidas / Sugestões
+
+Por favor partilhe as suas dúvidas e/ou sugestões no nosso [Fórum de Suporte](https://support.ost.pt).
 
 ---
 

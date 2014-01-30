@@ -19,8 +19,8 @@ O [*flow* de autorização](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#se
 A sua especificação oferece diferentes *flows* para diferentes tipos clientes:
 
 - [Aplicações web server-side](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-4.1)
-- [Aplicações client-side(javascript)](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-4.2)
-- [Aplicações nativas (desktop e mobile)](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-9)
+- [Aplicações client-side (`JavaScript`)](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-4.2)
+- [Aplicações nativas (*desktop* e *mobile*)](http://tools.ietf.org/html/draft-ietf-oauth-v2-16#section-9)
 
 
 ### Frameworks & Libraries

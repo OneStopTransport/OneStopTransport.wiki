@@ -11,7 +11,7 @@ As chaves podem ser geradas automaticamente na [_developer dashboard_](https://w
 
 ## Tipos de chave:
 
-- **Chave do tipo browser:** Esta chave só pode ser usada por aplicações _client-side_ (Javascript).
+- **Chave do tipo browser:** Esta chave só pode ser usada por aplicações _client-side_ (`JavaScript`).
 - **Chave do tipo server:** Esta chave só pode ser usada por aplicações _server-side_.
 
 ![Create keys](images/create_new_keys.png)
