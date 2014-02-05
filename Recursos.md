@@ -22,21 +22,21 @@ De momento, a plataforma disponibiliza somente os seguintes *datasets*:
 
 As API disponibilizadas pela plataforma One.Stop.Transport são protegidas por um de dois mecanismos possíveis:
 
-- [Autenticação por chave](Autenticação-por-chave)
+- [Autenticação por chave](Autenticac%CC%A7a%CC%83o-por-chave)
 - [OAuth](OAuth2)
 
 ### Dados protegidos por chave
 
-- [Dados estáticos de transportes públicos](Dados-estáticos-de-transportes-públicos)
+- [Dados estáticos de transportes públicos](Dados-esta%CC%81ticos-de-transportes-pu%CC%81blicos)
   - Serviços Municipalizados de Transportes Urbanos de Coimbra (SMTUC)
   - MoveAveiro - Empresa Municipal de Mobilidade, E.M.
   - CP - Comboios de Portugal
 - [Pontos de interesse](Pontos-de-interesse)
   - Dados do Município do Porto
-- [Divisões administrativas de Portugal](Divisões-administrativas)
+- [Divisões administrativas de Portugal](Diviso%CC%83es-administrativas)
 - [Planeador multimodal](Planeador-multimodal)
   - Integração com serviço [bike emotion](http://www.bikeemotion.com)
-- [Cálculo de rotas](Cálculo-de-rotas)
+- [Cálculo de rotas](C%C3%A1lculo-de-rotas)
 
 ### Dados protegidos por OAuth
 
