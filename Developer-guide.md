@@ -4,13 +4,15 @@ A tabela de conteúdos, apresentada em baixo, tem como objectivo uma pesquisa ma
 
 ---
 
-- [**Tipos de aplicações**](Tipos-de-aplicações)
+- [**Changelog**](Changelog)
+- [**Developer FAQ**](Developer-faq)
+- [**Tipos de aplicações**](Tipos-de-aplicac%CC%A7o%CC%83es)
 	- [Hosted Apps](Hosted-apps)
-		- [Contentor de Aplicações](Contentor-de-aplicações)
-			- [Dimensões dinâmicas das *canvas* de visualização](Dimensões-dinâmicas)
-			- [Modificações no URL](Modificações-no-URL)
-			- [Invocação das API JavaScript](Invocação-das-API-JavaScript)
-			- [Ambientes de execução das aplicações](Ambientes-de-execução-de-aplicações)
+		- [Contentor de Aplicações](Contentor-de-aplicac%CC%A7o%CC%83es)
+			- [Dimensões dinâmicas das *canvas* de visualização](Dimenso%CC%83es-dina%CC%82micas)
+			- [Modificações no URL](Modificac%CC%A7o%CC%83es-no-url)
+			- [Invocação das API JavaScript](Invocac%CC%A7a%CC%83o-das-API-Javascript)
+			- [Ambientes de execução das aplicações](Ambientes-de-execuc%CC%A7a%CC%83o-de-aplicac%CC%A7o%CC%83es)
 		- [Tutorial de Hosted Apps](Tutorial-hosted-app)
 	- [Packaged Apps](Packaged-apps)
 		- [W3C widgets](W3C-widgets)
@@ -19,18 +21,16 @@ A tabela de conteúdos, apresentada em baixo, tem como objectivo uma pesquisa ma
 		- [Tutorial de Mobile Apps](Tutorial-mobile-app)
 - [**Recursos disponíveis**](Recursos)
 	- *Segurança e autenticação*
-		- [Autenticação por chave](Autenticação-por-chave)
+		- [Autenticação por chave](Autenticac%CC%A7a%CC%83o-por-chave)
 		- [OAuth](OAuth2)
 	- *Dados protegidos por chave*
-		- [Dados estáticos de Transportes Públicos](Dados-estáticos-de-transportes-públicos)
+		- [Dados estáticos de Transportes Públicos](Dados-esta%CC%81ticos-de-transportes-pu%CC%81blicos)
 		- [Pontos de Interesse](Pontos-de-interesse)
-		- [Divisões administrativos de Portugal](Divisões-administrativas)
+		- [Divisões administrativos de Portugal](Diviso%CC%83es-administrativas)
 		- [Planeador multimodal](Planeador-multimodal)
-		- [Cálculo de rotas](Cálculo-de-rotas)
+		- [Cálculo de rotas](C%C3%A1lculo-de-rotas)
 	- *Dados protegidos por OAuth*
 		- [Dados do utilizador](User)
 		- [Activity Stream](Activity-stream)
 	- *Outros recursos*
 		- [Melhoramento do sinal GPS](Melhoramento do Sinal GPS)
-- [**Developer FAQ**](Developer-faq)
-- [**Changelog**](Changelog)
