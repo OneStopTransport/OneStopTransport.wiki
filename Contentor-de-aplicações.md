@@ -2,7 +2,7 @@ As aplicações do tipo *Hosted* são carregadas no contexto da *OST* através d
 
 Este contentor inclui um pequeno *script* `JavaScript` (disponibilizado no passo final do processo de criação de aplicações deste tipo) que deve ser incluído na aplicação. Designado por *Application Container Client*, este permite uma contextualização mais transparente com a plataforma, nomeadamente no que diz respeito a:
 
-- [Dimensões dinâmicas das canvas de visualização](Dimensões-dinâmicas)
-- [Modificações no endereço URL](Modificações-no-URL)
-- [Invocação das API JavaScript](Invocação-das-API-JavaScript)
-- [Ambientes de execução de aplicações](Ambientes-de-execução-de-aplicações)
+- [Dimensões dinâmicas das canvas de visualização](Dimenso%CC%83es-dina%CC%82micas)
+- [Modificações no endereço URL](Modificac%CC%A7o%CC%83es-no-url)
+- [Invocação das API JavaScript](Invocac%CC%A7a%CC%83o-das-API-Javascript)
+- [Ambientes de execução de aplicações](Ambientes-de-execuc%CC%A7a%CC%83o-de-aplicac%CC%A7o%CC%83es)
