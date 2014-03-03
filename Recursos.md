@@ -1,4 +1,4 @@
-Use o nosso [API explorer](https://developer.ost.pt/api-explorer) para testar e conhecer os nossos serviços de uma maneira fácil e intuitiva. É só preciso de criar uma chave do tipo browser para fazer uso total desta funcionalidade.
+Use o nosso [API explorer](https://developer.ost.pt/api-explorer) para testar e conhecer os nossos serviços de uma maneira fácil e intuitiva. É só preciso de criar uma chave do tipo browser para fazer uso total desta funcionalidade. Alternativamente, poderá usar serviços como o [Postman](http://www.getpostman.com/) ou o [hurl](http://www.hurl.it/).
 
 De momento, a plataforma disponibiliza somente os seguintes *datasets*:
 
