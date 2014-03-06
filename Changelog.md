@@ -4,7 +4,7 @@
 
 #### API: Events
 
-* [_feature_] Nova API que retorna os [Events API](https://developer.ost.pt/api-explorer/#!/events) existentes na base de dados da OST. Tem um funcionamento em tudo semelhante à dos [POIs API](https://developer.ost.pt/api-explorer/#!/pois), mas permite também a procura por eventos que ocorrem depois de uma determinada data (campo `start_date`).
+* [_feature_] Nova API que retorna os [eventos](https://developer.ost.pt/api-explorer/#!/events) existentes na base de dados da OST. Tem um funcionamento em tudo semelhante à dos [Pontos de Interesse](https://developer.ost.pt/api-explorer/#!/pois), mas permite também a procura por eventos que ocorrem depois de uma determinada data (campo `start_date`).
 
 ---
 
