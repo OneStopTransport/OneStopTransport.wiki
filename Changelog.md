@@ -1,3 +1,13 @@
+### Versão 1.9.0
+
+**Data da release:** 06 de Março de 2014
+
+#### API: Events
+
+* [_feature_] Nova API que retorna os [Events API](https://developer.ost.pt/api-explorer/#!/events) existentes na base de dados da OST. Tem um funcionamento em tudo semelhante à dos [POIs API](https://developer.ost.pt/api-explorer/#!/pois), mas permite também a procura por eventos que ocorrem depois de uma determinada data (campo `start_date`).
+
+---
+
 ### Versão 1.8.1
 
 **Data da release:** 27 de Janeiro de 2014
