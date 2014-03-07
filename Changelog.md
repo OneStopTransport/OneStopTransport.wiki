@@ -6,6 +6,10 @@
 
 * [_feature_] Nova API que retorna os [eventos](https://developer.ost.pt/api-explorer/#!/events) existentes na base de dados da OST. Tem um funcionamento em tudo semelhante à dos [Pontos de Interesse](https://developer.ost.pt/api-explorer/#!/pois), mas permite também a procura por eventos que ocorrem depois de uma determinada data (campo `start_date`).
 
+#### Support Forum
+
+* [_enhancement_] Já não é possível submeter *feedback* anonimamente, para evitar que o autor não receba notificações das respostas.
+
 ---
 
 ### Versão 1.8.1
