@@ -1,3 +1,17 @@
+### Versão 1.10.0
+
+**Data da release:** 20 de Março de 2014
+
+#### API: Events / Points of Interest (POIs)
+
+* [_feature_] As API referentes aos [Eventos](https://developer.ost.pt/api-explorer/#!/events), aos [Pontos de Interesse](https://developer.ost.pt/api-explorer/#!/pois) e respectivas [Categorias](https://developer.ost.pt/api-explorer/#!/categories), oferecem agora **internacionalização** (`i18n`) dos seus dados. Utilizando o _HTTP Header_ `Accept-Language`, é possível obter os dados em castelhano (passando o valor `es` ou `es_ES`) e em inglês (passando o valor `en` ou `en_GB`). Tal como documentado [aqui](Recursos), pode-se utilizar a ferramenta [Postman](http://www.getpostman.com/) ou o [hurl](http://www.hurl.it/) para testar esta funcionalidade.
+
+#### API Explorer
+
+* [_feature_] Já é possível utilizar as API com autenticação por OAuth ([users](https://developer.ost.pt/api-explorer/#!/users) e [activitystream](https://developer.ost.pt/api-explorer/#!/activitystream)). Saiba mais sobre como usar o protocolo OAuth [aqui](OAuth2).
+
+---
+
 ### Versão 1.9.0
 
 **Data da release:** 06 de Março de 2014
