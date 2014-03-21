@@ -2,15 +2,31 @@
 
 **Data da release:** 20 de Março de 2014
 
-#### API: Events / Points of Interest (POIs)
+#### API
 
-* [_feature_] As API referentes aos [Eventos](https://developer.ost.pt/api-explorer/#!/events), [Pontos de Interesse](https://developer.ost.pt/api-explorer/#!/pois) e respectivas [Categorias](https://developer.ost.pt/api-explorer/#!/categories), oferecem agora a internacionalização (`i18n`) dos seus dados. Utilizando o _HTTP Header_ `Accept-Language`, é possível obter os dados em castelhano (passando o valor `es` ou `es_ES`) e em inglês (passando o valor `en` ou `en_GB`). Tal como documentado [aqui](Recursos), pode-se utilizar as ferramentas [Postman](http://www.getpostman.com/) ou [hurl](http://www.hurl.it/) para testar esta funcionalidade.
+* [ _feature_ ] As API referentes aos [Eventos](https://developer.ost.pt/api-explorer/#!/events), [Pontos de Interesse](https://developer.ost.pt/api-explorer/#!/pois) e respectivas [Categorias](https://developer.ost.pt/api-explorer/#!/categories), oferecem agora a internacionalização (`i18n`) dos seus dados. Utilizando o _HTTP Header_ `Accept-Language`, é possível obter os dados em castelhano (passando o valor `es` ou `es_ES`) e em inglês (passando o valor `en` ou `en_GB`). Tal como documentado [aqui](Recursos), pode-se utilizar as ferramentas [Postman](http://www.getpostman.com/) ou [hurl](http://www.hurl.it/) para testar esta funcionalidade.
 
-* [_enhancement_] A API de Pontos de Interesse agora retorna as _Tags_ associadas a cada _Resource_. Estes dados também estão disponíveis com internacionalização.
+* [ _enhancement_ ] O recurso `pois` agora devolve também as _Tags_ associadas a cada Ponto de Interesse. Estes dados também estão disponíveis com internacionalização.
+
+* [ _enhancement_ ] No recurso `agencies` os objectos devolvidos estão agora ordenados por `agency_name`.
+
+#### Resource Versioning
+
+* [ _feature_ ] O recurso `routes` tem uma nova versão (`v2`). Nesta versão o parâmetro de query `agency` é obrigatório. 
+
+* [ _feature_ ] O recurso `trips` tem uma nova versão (`v2`). Nesta versão o parâmetro de query `route` é obrigatório.
+
+* [ _feature_ ] O recurso `stops` tem uma nova versão (`v2`). Nesta versão é obrigatório o uso de um dos seguintes parâmetros de query: `agency`, `route` ou `trip`.
+
+* [ _feature_ ] O recurso `pois` tem uma nova versão (`v2`). Nesta versão, o JSON devolvido não contemplam as chaves `start_time` e  `end_time`. 
+
+Para obter as novas versões dos recursos (e.g. das `routes`), basta usar o parâmetro `version` no URL, como se pode ver no [API Explorer](https://developer.ost.pt/api-explorer/#!/routes/findRoutes_get_0).
+
+De salientar também que as novas versões dos recursos acima apresentadas, serão futuramente as versões *default* dos respectivos recursos. A equipa da OST aconselha os developers a migrarem as suas aplicações de acordo com essas alterações.
 
 #### API Explorer
 
-* [_feature_] Já é possível utilizar as API com autenticação por OAuth ([users](https://developer.ost.pt/api-explorer/#!/users) e [activitystream](https://developer.ost.pt/api-explorer/#!/activitystream)). Saiba mais sobre como usar o protocolo OAuth [aqui](OAuth2).
+* [ _feature_ ] Já é possível utilizar as API com autenticação por OAuth ([users](https://developer.ost.pt/api-explorer/#!/users) e [activitystream](https://developer.ost.pt/api-explorer/#!/activitystream)). Saiba mais sobre como usar o protocolo OAuth [aqui](OAuth2).
 
 ---
 
@@ -20,11 +36,11 @@
 
 #### API: Events
 
-* [_feature_] Nova API que retorna os [eventos](https://developer.ost.pt/api-explorer/#!/events) existentes na base de dados da OST. Tem um funcionamento em tudo semelhante à dos [Pontos de Interesse](https://developer.ost.pt/api-explorer/#!/pois), mas permite também a procura por eventos que ocorrem depois de uma determinada data (campo `start_date`).
+* [ _feature_ ] Nova API que retorna os [eventos](https://developer.ost.pt/api-explorer/#!/events) existentes na base de dados da OST. Tem um funcionamento em tudo semelhante à dos [Pontos de Interesse](https://developer.ost.pt/api-explorer/#!/pois), mas permite também a procura por eventos que ocorrem depois de uma determinada data (campo `start_date`).
 
 #### Support Forum
 
-* [_enhancement_] Já não é possível submeter *feedback* anonimamente, para evitar que o autor não receba notificações das respostas.
+* [ _enhancement_ ] Já não é possível submeter *feedback* anonimamente, para evitar que o autor não receba notificações das respostas.
 
 ---
 
@@ -34,7 +50,7 @@
 
 #### API: Category has parent?
 
-* [_feature_] A API de categorias de Pontos de Interesse agora possui um atributto (*boolean*) de nome `has_parent` que permite filtrar as categorias pelo facto de terem uma categoria-pai ou não.
+* [ _feature_ ] A API de categorias de Pontos de Interesse agora possui um atributto (*boolean*) de nome `has_parent` que permite filtrar as categorias pelo facto de terem uma categoria-pai ou não.
 
 ---
 
@@ -44,15 +60,15 @@
 
 #### E-mail confirmation
 
-* [_enhancement_] Quando um utilizador se regista na plataforma, é-lhe enviado um e-mail com um link para activar a sua conta, só podendo autenticar-se em www.ost.pt depois de proceder a essa activação.
+* [ _enhancement_ ] Quando um utilizador se regista na plataforma, é-lhe enviado um e-mail com um link para activar a sua conta, só podendo autenticar-se em www.ost.pt depois de proceder a essa activação.
 
 #### OAuth 1.0 
 
-* [_feature_] Foi descontinuado o protocolo de autorização `OAuth 1.0`, tal como havia sido [publicado](http://blog.ost.pt/post/72651694715/descontinuacao-do-oauth-1-0 "Descontinuação do OAuth 1.0"), e foram removidos alguns _legacy URL_ (descontinuados).
+* [ _feature_ ] Foi descontinuado o protocolo de autorização `OAuth 1.0`, tal como havia sido [publicado](http://blog.ost.pt/post/72651694715/descontinuacao-do-oauth-1-0 "Descontinuação do OAuth 1.0"), e foram removidos alguns _legacy URL_ (descontinuados).
 
 #### Internacionalização
 
-* [_enhancement_] Foram melhoradas algumas traduções para português.
+* [ _enhancement_ ] Foram melhoradas algumas traduções para português.
 
 ---
 
@@ -62,23 +78,23 @@
 
 #### Search Apps
 
-* [_feature_] É possível agora pesquisar pelas aplicações existentes no catálogo de aplicações.
+* [ _feature_ ] É possível agora pesquisar pelas aplicações existentes no catálogo de aplicações.
 
     ![search](https://raw.github.com/wiki/OneStopTransport/OneStopTransport/images/search_apps.png)
 
 #### Unpublish Apps
 
-* [_feature_] Depois de publicada uma aplicação, só era possível removê-la do catálogo de aplicações, agora já é possível fazer *unpublish* dessa *app*.
+* [ _feature_ ] Depois de publicada uma aplicação, só era possível removê-la do catálogo de aplicações, agora já é possível fazer *unpublish* dessa *app*.
 
 #### Design do Portal
 
-* [_feature_] As aplicações podem ser associadas a uma iniciativa, por exemplo um determinado concurso de aplicações, o que permite catalogar com mais detalhe as *apps* presentes no portal e as que serão submetidas no futuro.
+* [ _feature_ ] As aplicações podem ser associadas a uma iniciativa, por exemplo um determinado concurso de aplicações, o que permite catalogar com mais detalhe as *apps* presentes no portal e as que serão submetidas no futuro.
 
-* [_enhancement_] Foram actualizados os [*styleguides*](https://developer.ost.pt/docs/front-end-style-guides/) para a mais recente versão do *Bootstrap*.
+* [ _enhancement_ ] Foram actualizados os [*styleguides*](https://developer.ost.pt/docs/front-end-style-guides/) para a mais recente versão do *Bootstrap*.
 
 #### Campo `last_modified` do *resource* POI
 
-* [_enhancement_] O campo `last_modified` do *resource* POI reflecte agora eventuais actualizações à categoria à qual pertence ou às *tags* que lhe estejam associadas.
+* [ _enhancement_ ] O campo `last_modified` do *resource* POI reflecte agora eventuais actualizações à categoria à qual pertence ou às *tags* que lhe estejam associadas.
 
 ---
 
