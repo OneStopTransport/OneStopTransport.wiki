@@ -16,7 +16,7 @@ A *API* de pontos de interesse oferece um conjunto de serviços úteis para o *d
 É igualmente possível obter conteúdos internacionalizados em diferentes línguas, recorrendo ao *header* `accept-language` do pedido. Os valores admissíveis para este header são:
 
 - `pt_PT`: português de Portugal (*default*).
-- `en_GB`: inglês Británico.
+- `en_GB`: inglês Britânico.
 - `es_ES`: castelhano de Espanha.
 
 ---
