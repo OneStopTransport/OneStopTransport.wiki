@@ -9,7 +9,15 @@ A *API* de pontos de interesse oferece um conjunto de serviços úteis para o *d
 * Obter os POI dentro de uma determinada área:
 
 > https://api.ost.pt/pois?key=key&center=-8.0,40.0&range=10
+
 > https://api.ost.pt/pois?key=key&corner1=-8.0,40.0&corner2=-9.0,41.0
+
+
+É igualmente possível obter conteúdos internacionalizados em diferentes línguas, recorrendo ao *header* `accept-language` do pedido. Os valores admissíveis para este header são:
+
+- `pt_PT`: português de Portugal (*default*).
+- `en_GB`: inglês Británico.
+- `es_ES`: castelhano de Espanha.
 
 ---
 
