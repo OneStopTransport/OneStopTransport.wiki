@@ -9,11 +9,18 @@ A *API* de Eventos oferece um conjunto de serviços úteis para o *developer*, e
 * Obter os Eventos dentro de uma determinada área:
 
 > https://api.ost.pt/events?key=key&center=-8.0,40.0&range=10
+
 > https://api.ost.pt/events?key=key&corner1=-8.0,40.0&corner2=-9.0,41.0
 
 * E, claro, obter os eventos a partir de uma determinada data:
 
 > https://api.ost.pt/events?key=key&start_date=2013-11-30
+
+É igualmente possível obter conteúdos internacionalizados em diferentes línguas, recorrendo ao *header* `accept-language` do pedido. Os valores admissíveis para este *header* são:
+
+- `pt_PT`: português de Portugal (*default*).
+- `en_GB`: inglês Británico.
+- `es_ES`: castelhano de Espanha.
 
 ---
 
