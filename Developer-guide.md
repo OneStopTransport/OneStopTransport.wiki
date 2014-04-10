@@ -35,5 +35,8 @@ A tabela de conteúdos, apresentada em baixo, tem como objectivo uma pesquisa ma
 		- [Activity Stream](Activity-stream)
 	- *Outros recursos*
 		- [Melhoramento do sinal GPS](Melhoramento do Sinal GPS)
-		- [GTFS Editors](GTFS-Editors)
 - [**Sugestão de Recursos**](Sugest%C3%A3o-de-recursos)
+
+<!---
+                - [GTFS Editors](GTFS-Editors)
+-->
