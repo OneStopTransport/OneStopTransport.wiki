@@ -20,4 +20,4 @@ Conheça melhor o projecto [TICE.Mobilidade](http://tice.mobilidade.ipn.pt), em 
 
 Desenvolva aplicações sobre os dados que disponibilizamos e ajude-nos a aumentar a comunidade *Open Data* em Portugal! Este contributo é essencial para cativar o interesse das operadoras de transporte a partilhar os seus dados.
 
-[**Get started!**](wiki/Developer-guide)
+[**Get started!**](wiki/Pt:Developer-guide)
