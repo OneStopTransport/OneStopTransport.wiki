@@ -43,7 +43,7 @@ As API disponibilizadas pela plataforma One.Stop.Transport são protegidas por u
 ### Dados protegidos por OAuth
 
 - [Dados do utilizador](User)
-- [Acitivity Stream](Activity-stream)
+- [Activity Stream](Activity-stream)
 
 ### Outros recursos
 
