@@ -6,8 +6,8 @@ De momento, a plataforma disponibiliza somente os seguintes *datasets*:
 
     ![Dados estáticos de transporte no API Explorer](images/api_explorer_gtfs.png)
 
-- Pontos de Interesse dos vários distritos de Portugal;
-- Eventos do Munícipio do Porto;
+- Pontos de Interesse do Município do Porto;
+- Eventos do Município do Porto;
 
     ![Eventos e POI no API Explorer](images/api_explorer_pois.png)
 
