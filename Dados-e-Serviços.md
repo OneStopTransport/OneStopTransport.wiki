@@ -45,6 +45,47 @@ As API disponibilizadas pela plataforma One.Stop.Transport são protegidas por u
 - [Dados do utilizador](User)
 - [Activity Stream](Activity-stream)
 
+
+### Abrangência dos Dados
+
+#### - Transport Data
+
+Data Provider | Routes | Stoptimes | Stops | Shapes
+--- | --- | --- | --- | --- 
+SMTUC | √ | √ | √ | √ <sup>1</sup>
+MoveAveiro | √ | √ | √ | √ <sup>2</sup>
+CP | √ | √ | √ | X
+
+<pre>
+√ <sup>1</sup> - Shapes provided by agency have reasonable quality.
+√ <sup>2</sup> - Shapes not provided by agency.
+</pre>
+
+
+#### - Touristic Data
+
+Data Provider | POIs | Events | Circuits | Categories
+--- | --- | --- | --- | ---
+PortoDigital | √ | √ | X | √
+
+
+#### - Geographic data
+
+Data Provider | Streets | Parishes | Municipalities | Districts
+--- | --- | --- | --- | ---
+CAOP | X | √ | √ | √
+
+
+#### - Services
+
+API | Description
+--- | ---
+Distance | Calculates distance between two POIs and/or between two stops.
+Whereat | Gets the administrative data of a given point (longitude, latitude).
+Trip planning | Calculates the best (intermodal) public trasport plan between two locations.
+
+---
+
 ### Outros recursos
 
 - [API JavaScript](https://developer.ost.pt/js-api/template.html#comm-api/en) - De forma a garantir a interacção inter-aplicação e com o próprio portal, foram desenvolvidas API `JavaScript` que os *developers* podem utilizar nas suas aplicações. Cada tipo de aplicação (*hosted* ou *packaged*) tem as suas especificidades técnicas e, por isso, a cada uma estão associados contentores, *scripts* implementados de forma a garantir o acesso correcto às API. Isto é transparente para os *developers*, excepto nas *hosted apps* em que é necessário importar o contentor (ficheiro `JavaScript`) manualmente. Exemplo de utilização destas API a partir do *web inspector* do browser (de notar que tem que se escolher a *frame* correcta para o fazer):
