@@ -48,7 +48,7 @@ As API disponibilizadas pela plataforma One.Stop.Transport são protegidas por u
 
 ### Abrangência dos Dados
 
-#### - Transport Data
+#### Transportes Públicos
 
 Data Provider | Routes | Stoptimes | Stops | Shapes
 --- | --- | --- | --- | --- 
@@ -57,26 +57,26 @@ MoveAveiro | √ | √ | √ | √ <sup>2</sup>
 CP | √ | √ | √ | X
 
 <pre>
-√ <sup>1</sup> - Shapes provided by agency have reasonable quality.
-√ <sup>2</sup> - Shapes not provided by agency.
+√ <sup>1</sup> - Shapes fornecidas pela operadora com qualidade razoável.
+√ <sup>2</sup> - Shapes não fornecidas pela operadora.
 </pre>
 
 
-#### - Touristic Data
+#### Turismo
 
 Data Provider | POIs | Events | Circuits | Categories
 --- | --- | --- | --- | ---
 PortoDigital | √ | √ | X | √
 
 
-#### - Geographic data
+#### Geografia
 
 Data Provider | Streets | Parishes | Municipalities | Districts
 --- | --- | --- | --- | ---
 CAOP | X | √ | √ | √
 
 
-#### - Services
+#### Serviços
 
 API | Description
 --- | ---
