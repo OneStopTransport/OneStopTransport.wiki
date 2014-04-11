@@ -19,7 +19,7 @@ A tabela de conteúdos, apresentada em baixo, tem como objectivo uma pesquisa ma
 		- [Tutorial de Packaged Apps](Tutorial-packaged-app)
    - [Mobile Apps](Mobile-apps)
 		- [Tutorial de Mobile Apps](Tutorial-mobile-app)
-- [**Recursos disponíveis**](Recursos)
+- [**Dados e Serviços disponíveis**](Dados-e-Serviços)
 	- *Segurança e autenticação*
 		- [Autenticação por chave](Autenticac%CC%A7a%CC%83o-por-chave)
 		- [OAuth](OAuth2)
