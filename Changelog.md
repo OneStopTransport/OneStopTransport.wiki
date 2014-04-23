@@ -10,7 +10,7 @@
 
 * [ _enhancement_ ] A API referente aos [Eventos](https://developer.ost.pt/api-explorer/#!/events) devolve o Ponto de Interesse associado ao mesmo, no campo `parent_poi`.
 
-* [ _enhancement_ ] A API de [Eventos](https://developer.ost.pt/api-explorer/#!/events) consegue devolver os eventos que **ainda** estão a decorrer numa determinada data, através do parâmetro `ongoing`. Para obter os eventos que estão a decorrer no dia 25 de Abril:
+* [ _enhancement_ ] A API de [Eventos](https://developer.ost.pt/api-explorer/#!/events) consegue devolver os eventos que **ainda** estão a decorrer numa determinada data, através do parâmetro `ongoing`. Por exemplo, para obter os eventos que estão a decorrer no dia 25 de Abril:
 
       ```
       https://api.ost.pt/events?ongoing=2014-04-25
