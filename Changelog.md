@@ -1,3 +1,21 @@
+### Versão 1.11.0
+
+**Data da release:** 23 de Abril de 2014
+
+#### API
+
+* [ _feature_ ] O [API Explorer](https://developer.ost.pt/api-explorer) da OST agora permite obter dados referentes aos Eventos, Pontos de Interesse e respectivas Categorias em várias línguas, possibilitando o utilizador de escolher em que língua pretende obter os dados:
+
+   ![accept language](https://raw.github.com/wiki/OneStopTransport/OneStopTransport/images/accept_language.png)
+
+* [ _enhancement_ ] A API referente aos [Eventos](https://developer.ost.pt/api-explorer/#!/events) devolve o Ponto de Interesse associado ao mesmo, no campo `parent_poi`.
+
+* [ _enhancement_ ] A API de [Eventos](https://developer.ost.pt/api-explorer/#!/events) consegue devolver os eventos que **ainda** estão a decorrer numa determinada data, através do parâmetro `ongoing`. Para obter os eventos que estão a decorrer no dia 25 de Abril:
+
+        ```
+	https://api.ost.pt/events?ongoing=2014-04-25
+	```
+
 ### Versão 1.10.0
 
 **Data da release:** 20 de Março de 2014
