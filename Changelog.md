@@ -12,9 +12,9 @@
 
 * [ _enhancement_ ] A API de [Eventos](https://developer.ost.pt/api-explorer/#!/events) consegue devolver os eventos que **ainda** estão a decorrer numa determinada data, através do parâmetro `ongoing`. Para obter os eventos que estão a decorrer no dia 25 de Abril:
 
-        ```
-	https://api.ost.pt/events?ongoing=2014-04-25
-	```
+      ```
+      https://api.ost.pt/events?ongoing=2014-04-25
+      ```
 
 ### Versão 1.10.0
 
