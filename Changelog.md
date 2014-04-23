@@ -16,6 +16,8 @@
       https://api.ost.pt/events?ongoing=2014-04-25
       ```
 
+---
+
 ### Versão 1.10.0
 
 **Data da release:** 20 de Março de 2014
