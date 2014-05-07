@@ -5,7 +5,7 @@ Este tipo de aplicações não têm de cumprir qualquer requisito tecnológico p
 - Contextualização com a plataforma 
 - Enquadramento visual.
 
-Relativamente ao primeiro ponto, as *Hosted Apps* são carregadas no contexto da plataforma *OST* através de um [contentor (designado por *Application Container*)](Contentor-de-aplicações). Este permite uma contextualização mais transparente com a plataforma e acesso a funcionalidades diversas. Para esse fim, as aplicações deverão incluir em todas as suas páginas, um pequeno *script* que é disponibilizado no passo final do processo de criação de aplicações. 
+Relativamente ao primeiro ponto, as *Hosted Apps* são carregadas no contexto da plataforma *OST* através de um [contentor (designado por *Application Container*)](Contentor-de-aplicac%CC%A7o%CC%83es). Este permite uma contextualização mais transparente com a plataforma e acesso a funcionalidades diversas. Para esse fim, as aplicações deverão incluir em todas as suas páginas, um pequeno *script* que é disponibilizado no passo final do processo de criação de aplicações. 
 
 No sentido de proporcionar um enquadramento estético para com a plataforma *OST* e outras aplicações existentes no *marketplace*, é disponibilizado um [pacote de estilos](https://developer.ost.pt/docs/front-end-style-guides/).
 
