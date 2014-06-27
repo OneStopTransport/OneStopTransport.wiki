@@ -1,7 +1,7 @@
 Ao incluir o cliente do contentor, tem acesso às API `JavaScript` em aplicações do tipo *Hosted*. Desta forma, apesar das aplicações *Hosted* serem externas à plataforma, podem interagir com o portal e outras aplicações, da mesma forma que o fariam se fossem executadas de forma embebida (*Packaged Apps*). Para fazer uma chamada a uma das API deve invocar da seguinte forma:
 
 <!--
-Ao incluir o cliente do contentor, tem acesso às API’s JavaScript em aplicações do tipo *Hosted*. Desta forma, apesar das aplicações *Hosted* serem externas à plataforma, podem interagir com o portal e outras aplicações, da mesma forma que o fariam se fossem executadas de forma embebida (*Packaged Apps* e *Web Layers*). Para fazer uma chamada a uma das API’s deve invocar da seguinte forma:
+Ao incluir o cliente do contentor, tem acesso às API JavaScript em aplicações do tipo *Hosted*. Desta forma, apesar das aplicações *Hosted* serem externas à plataforma, podem interagir com o portal e outras aplicações, da mesma forma que o fariam se fossem executadas de forma embebida (*Packaged Apps* e *Web Layers*). Para fazer uma chamada a uma das API deve invocar da seguinte forma:
 -->
 
 ```javascript
