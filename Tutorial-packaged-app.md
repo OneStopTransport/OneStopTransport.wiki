@@ -88,7 +88,7 @@ Neste momento, a sua aplicação está criada mas não publicada para os outros 
 
 ![Administração da Aplicação](images/tutorials/hosted/administration.png)
 
-Após isso é só aceder à *tab* “Publicar no Marketplace” (na língua inglesa, “Publish to Marketplace”) e carregar no butão de publicação.
+Após isso é só aceder à *tab* “Publicar no Marketplace” (na língua inglesa, “Publish to Marketplace”) e carregar no botão de publicação.
 
 ![publication](images/tutorials/hosted/publication.png)
 
