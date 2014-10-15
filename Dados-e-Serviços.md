@@ -31,6 +31,7 @@ As API disponibilizadas pela plataforma One.Stop.Transport são protegidas por u
   - Serviços Municipalizados de Transportes Urbanos de Coimbra (SMTUC)
   - MoveAveiro - Empresa Municipal de Mobilidade, E.M.
   - CP - Comboios de Portugal
+  - Transdev
 - [Pontos de interesse](Pontos-de-interesse)
   - Dados do Município do Porto
 - [Eventos](Eventos)
@@ -39,6 +40,7 @@ As API disponibilizadas pela plataforma One.Stop.Transport são protegidas por u
 - [Planeador multimodal](Planeador-multimodal)
   - Integração com serviço [bike emotion](http://www.bikeemotion.com)
 - [Cálculo de rotas](C%C3%A1lculo-de-rotas)
+
 
 ### Dados protegidos por OAuth
 
