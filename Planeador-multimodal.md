@@ -13,7 +13,7 @@ As geometrias da rota calculada estão **codificadas**. Para as descodificar est
 
 Para mais informações:
 
-- [Encoding Polylines for Google Maps]
+- [Encoding Polylines for Google Maps](Encoding-Polylines-for-Google-Maps)
 - [Encoded Polyline Algorithm Format](https://developers.google.com/maps/documentation/utilities/polylinealgorithm)
 
 
