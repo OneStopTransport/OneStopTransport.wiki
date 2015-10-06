@@ -29,7 +29,6 @@ A tabela de conteúdos, apresentada em baixo, tem como objectivo uma pesquisa ma
 		- [Eventos](Eventos)
 		- [Divisões administrativos de Portugal](Diviso%CC%83es-administrativas)
 		- [Planeador multimodal](Planeador-multimodal)
-		- [Cálculo de rotas](C%C3%A1lculo-de-rotas)
 	- *Dados protegidos por OAuth*
 		- [Dados do utilizador](User)
 		- [Activity Stream](Activity-stream)
