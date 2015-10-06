@@ -1,6 +1,6 @@
 A plataforma *One.Stop.Transport* disponibiliza através da sua *API* dadas estáticos de transportes públicos de funcionamento previsível tais como operadoras de transporte de autocarros, metro, entre outros. Dados em tempo real ou time-sensitive não são aqui contemplados.
 
-A representção destes dados é baseada no [General transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/reference):
+A representação destes dados é baseada no [General transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/reference):
 
 <table border="1">
     <tr>
