@@ -1,4 +1,4 @@
-Bem-vindo à *wiki* da *OneStopTransport*! \o/
+Bem-vindo à *wiki* da *OneStopTransport*! \o/ 
 
 ![logo](wiki/images/ost_logo_small.png)
 
